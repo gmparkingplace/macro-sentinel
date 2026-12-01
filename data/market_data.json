@@ -1,119 +1,119 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "indices": {
     "sp500": {
-      "close": 7297.49,
-      "prev_close": 7182.78,
-      "change_pct": 1.6,
-      "pct_52w": 64.2
+      "close": 7344.73,
+      "prev_close": 7297.49,
+      "change_pct": 0.65,
+      "pct_52w": 67.3
     },
     "nasdaq100": {
-      "close": 26726.39,
-      "prev_close": 26046.9,
-      "change_pct": 2.61,
-      "pct_52w": 45.6
+      "close": 27065.43,
+      "prev_close": 26726.39,
+      "change_pct": 1.27,
+      "pct_52w": 49.6
     },
     "russell": {
-      "close": 2750.3,
-      "prev_close": 2704.06,
-      "change_pct": 1.71,
-      "pct_52w": 51.9
+      "close": 2751.26,
+      "prev_close": 2750.3,
+      "change_pct": 0.03,
+      "pct_52w": 52.1
     },
     "vix": {
-      "close": 23.81,
-      "prev_close": 26.8,
-      "change_pct": -11.16,
-      "pct_52w": 39.1
+      "close": 20.48,
+      "prev_close": 21.96,
+      "change_pct": -6.74,
+      "pct_52w": 26.6
     }
   },
   "rates": {
     "us2y": {
-      "value": 4.61,
-      "date": "2026-11-25",
-      "change_pct": -0.43,
-      "prev_value": 4.63
+      "value": 4.69,
+      "date": "2026-11-27",
+      "change_pct": 1.74,
+      "prev_value": 4.61
     },
     "us10y": {
-      "value": 4.85,
-      "date": "2026-11-25",
-      "change_pct": -1.22,
-      "prev_value": 4.91
+      "value": 4.94,
+      "date": "2026-11-27",
+      "change_pct": 1.86,
+      "prev_value": 4.85
     },
     "tips10y": {
-      "value": 2.73,
-      "date": "2026-11-25",
-      "change_pct": -2.15,
-      "prev_value": 2.79
+      "value": 2.79,
+      "date": "2026-11-27",
+      "change_pct": 2.2,
+      "prev_value": 2.73
     }
   },
   "spreads": {
     "us2s10s": {
-      "value": 0.25,
-      "date": "2026-11-27",
-      "change_pct": 4.17,
-      "prev_value": 0.24
+      "value": 0.19,
+      "date": "2026-11-30",
+      "change_pct": -24.0,
+      "prev_value": 0.25
     },
     "us5s30s": {
       "value": null,
       "date": null
     },
     "hy_spread": {
-      "value": 3.77,
-      "date": "2026-11-26",
-      "change_pct": 0.0,
+      "value": 3.68,
+      "date": "2026-11-27",
+      "change_pct": -2.39,
       "prev_value": 3.77
     },
     "fra_ois": {
       "value": 3.88,
-      "date": "2026-11-25",
+      "date": "2026-11-27",
       "change_pct": 0.0,
       "prev_value": 3.88
     }
   },
   "fx": {
     "dxy": {
-      "value": 123.5978,
-      "date": "2026-11-20",
-      "change_pct": 0.06,
-      "prev_value": 123.5253
+      "value": 123.9881,
+      "date": "2026-11-27",
+      "change_pct": -0.09,
+      "prev_value": 124.1034
     },
     "usdkrw": {
-      "close": 1333.9,
-      "prev_close": 1343.53,
-      "change_pct": -0.72,
-      "pct_52w": 5.4
+      "close": 1327.2,
+      "prev_close": 1331.47,
+      "change_pct": -0.32,
+      "pct_52w": 2.9
     },
     "usdjpy": {
-      "close": 159.28,
-      "prev_close": 159.21,
-      "change_pct": 0.04,
-      "pct_52w": 59.8
+      "close": 159.8,
+      "prev_close": 159.56,
+      "change_pct": 0.15,
+      "pct_52w": 64.3
     },
     "eurusd": {
-      "close": 1.1,
-      "prev_close": 1.1,
+      "close": 1.09,
+      "prev_close": 1.09,
       "change_pct": 0.0,
-      "pct_52w": 10.2
+      "pct_52w": 2.9
     }
   },
   "commodities": {
     "wti": {
-      "close": 83.08,
-      "prev_close": 83.68,
-      "change_pct": -0.72,
-      "pct_52w": 43.6
+      "close": 83.43,
+      "prev_close": 82.4,
+      "change_pct": 1.25,
+      "pct_52w": 44.1
     },
     "gold": {
-      "close": 3668.5,
-      "prev_close": 3535.8,
-      "change_pct": 3.75,
-      "pct_52w": 11.3
+      "close": 3690.3,
+      "prev_close": 3665.8,
+      "change_pct": 0.67,
+      "pct_52w": 12.3
     },
     "copper": {
-      "close": 5.6,
-      "prev_close": 5.33,
-      "change_pct": 5.07,
-      "pct_52w": 30.7
+      "close": 5.63,
+      "prev_close": 5.46,
+      "change_pct": 3.11,
+      "pct_52w": 28.7
     }
   },
   "liquidity": {
@@ -124,10 +124,10 @@
       "prev_value": 6741452.0
     },
     "rrp": {
-      "value": 0.35,
-      "date": "2026-11-27",
-      "change_pct": 16.67,
-      "prev_value": 0.3
+      "value": 0.242,
+      "date": "2026-11-30",
+      "change_pct": -30.86,
+      "prev_value": 0.35
     },
     "m2": {
       "value": 23532.8,
@@ -138,52 +138,52 @@
   },
   "sectors": {
     "tech": {
-      "close": 160.15,
-      "change_pct": 2.8,
-      "change_4w": -16.15,
-      "pct_52w": 43.9
+      "close": 161.85,
+      "change_pct": 1.06,
+      "change_4w": -7.1,
+      "pct_52w": 46.1
     },
     "financials": {
-      "close": 57.16,
-      "change_pct": 1.15,
-      "change_4w": 1.84,
-      "pct_52w": 77.3
+      "close": 56.87,
+      "change_pct": -0.51,
+      "change_4w": -1.2,
+      "pct_52w": 75.0
     },
     "energy": {
-      "close": 61.67,
-      "change_pct": 1.26,
-      "change_4w": -9.91,
-      "pct_52w": 69.3
+      "close": 62.22,
+      "change_pct": 0.89,
+      "change_4w": -7.48,
+      "pct_52w": 71.3
     },
     "utilities": {
-      "close": 43.73,
-      "change_pct": 0.28,
-      "change_4w": 2.92,
-      "pct_52w": 58.5
+      "close": 43.56,
+      "change_pct": -0.39,
+      "change_4w": -0.25,
+      "pct_52w": 56.4
     },
     "healthcare": {
-      "close": 184.2,
-      "change_pct": 0.28,
-      "change_4w": 2.49,
-      "pct_52w": 84.2
+      "close": 183.3,
+      "change_pct": -0.49,
+      "change_4w": -0.7,
+      "pct_52w": 82.5
     },
     "consumer_disc": {
-      "close": 119.97,
-      "change_pct": 2.11,
-      "change_4w": 4.02,
-      "pct_52w": 78.1
+      "close": 120.29,
+      "change_pct": 0.27,
+      "change_4w": 1.8,
+      "pct_52w": 79.7
     },
     "industrials": {
-      "close": 165.56,
-      "change_pct": 1.6,
-      "change_4w": -1.74,
-      "pct_52w": 41.8
+      "close": 166.95,
+      "change_pct": 0.84,
+      "change_4w": -1.63,
+      "pct_52w": 45.5
     },
     "materials": {
-      "close": 52.15,
-      "change_pct": 1.84,
-      "change_4w": 0.56,
-      "pct_52w": 79.4
+      "close": 51.84,
+      "change_pct": -0.59,
+      "change_4w": -3.41,
+      "pct_52w": 76.8
     }
   },
   "macro": {
@@ -229,15 +229,15 @@
   },
   "sentiment": {
     "fear_greed": {
-      "score": 26,
+      "score": 33,
       "rating": "Fear"
     },
     "skew": {
-      "close": 145.9,
-      "change_pct": 2.7,
+      "close": 148.46,
+      "change_pct": 1.75,
       "signal": "yellow",
-      "combo_signal": "red",
-      "combo_label": "총체적위기(VIX↑+Skew↑)"
+      "combo_signal": "orange",
+      "combo_label": "숨겨진경고(VIX↓+Skew↑)"
     }
   },
   "calendar": [
@@ -274,74 +274,81 @@
   ],
   "news": [
     {
-      "title": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia",
-      "url": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
+      "title": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
+      "url": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Fri, 27 Nov 2026 20:16:00 GMT",
-      "title_ko": "These stocks soared the most during a wild week highlighted by Huang’s return to Nvidia"
+      "published": "Tue, 01 Dec 2026 11:11:00 GMT",
+      "title_ko": "One bank’s ‘outrageous’ 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving"
     },
     {
-      "title": "The warnings behind this week’s stock-market rally",
-      "url": "https://www.marketwatch.com/story/the-warnings-behind-this-weeks-stock-market-rally-86e5319c?mod=mw_rss_topstories",
+      "title": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500.",
+      "url": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Fri, 27 Nov 2026 18:40:00 GMT",
-      "title_ko": "The warnings behind this week’s stock-market rally"
+      "published": "Tue, 01 Dec 2026 10:50:00 GMT",
+      "title_ko": "Stocks are caught in a ‘Fed put’ trap. Why the S&P 500’s rally may stall at 7,500."
     },
     {
-      "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-      "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+      "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Fri, 27 Nov 2026 15:45:00 GMT",
-      "title_ko": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?"
+      "published": "Mon, 30 Nov 2026 22:29:00 GMT",
+      "title_ko": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq."
     },
     {
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 22:00:57 GMT",
-      "title_ko": "Inflation has shoppers hunting for value. That bodes well for Black Friday"
+      "title": "These were the worst-performing stocks during a November marked by market mood swings",
+      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "Mon, 30 Nov 2026 21:56:00 GMT",
+      "title_ko": "These were the worst-performing stocks during a November marked by market mood swings"
     },
     {
-      "title": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher",
-      "url": "https://www.cnbc.com/2026/11/26/trump-gdp-revision-investigation.html",
+      "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+      "url": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
       "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 15:52:00 GMT",
-      "title_ko": "Trump demands probe into 'record setting error' after third-quarter GDP data gets massive revision higher"
+      "published": "Tue, 01 Dec 2026 10:15:18 GMT",
+      "title_ko": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions"
     },
     {
-      "title": "The S&P 500 is in a correction. Bear markets and recessions don't always follow",
-      "url": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
+      "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
       "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 13:21:56 GMT",
-      "title_ko": "The S&P 500 is in a correction. Bear markets and recessions don't always follow"
+      "published": "Mon, 30 Nov 2026 22:00:35 GMT",
+      "title_ko": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties"
     },
     {
-      "title": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support",
-      "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+      "title": "China restricts exports of humanoid robots — and underlying tech",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
       "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 10:13:44 GMT",
-      "title_ko": "Chinese chip stocks notch biggest ever one-day gains as Beijing signals broader market support"
+      "published": "Tue, 01 Dec 2026 02:56:04 GMT",
+      "title_ko": "China restricts exports of humanoid robots — and underlying tech"
     },
     {
-      "title": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?",
-      "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+      "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+      "url": "https://www.cnbc.com/2026/11/30/jim-cramer-anthropic-stock-rebound-ai-market.html",
       "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 12:00:22 GMT",
-      "title_ko": "The Tech Download: Will Jensen Huang’s return be the spark the shaky AI market needs?"
+      "published": "Mon, 30 Nov 2026 23:27:29 GMT",
+      "title_ko": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market"
     },
     {
-      "title": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+      "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
       "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 14:52:40 GMT",
-      "title_ko": "German software firm SAP is reportedly cutting at least 10,000 jobs in AI push"
+      "published": "Tue, 01 Dec 2026 05:07:54 GMT",
+      "title_ko": "China tightens grip on outbound investment as firms grow more cautious of going abroad"
     },
     {
-      "title": "Private markets are more accessible than ever for investors. Getting out is another matter",
-      "url": "https://www.cnbc.com/2026/11/27/private-markets-retail-investors-liquidity.html",
+      "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
       "source": "CNBC",
-      "published": "Fri, 27 Nov 2026 08:05:09 GMT",
-      "title_ko": "Private markets are more accessible than ever for investors. Getting out is another matter"
+      "published": "Mon, 30 Nov 2026 20:53:28 GMT",
+      "title_ko": "Black Friday sales point to a strong holiday season for our favorite retail stocks"
+    },
+    {
+      "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+      "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "source": "CNBC",
+      "published": "Tue, 01 Dec 2026 11:23:18 GMT",
+      "title_ko": "Euro zone inflation eases from three-year high — but rate hike still looms"
     }
   ]
 }

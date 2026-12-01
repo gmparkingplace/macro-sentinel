@@ -1,17 +1,5 @@
 [
   {
-    "date": "2026-09-08",
-    "verdict": "AVOID",
-    "vix": 15.3,
-    "sp500": 7718.6,
-    "fg_score": 51,
-    "skew": 151.58,
-    "hy_spread": 2.65,
-    "us10y": 4.77,
-    "wti": 92.39,
-    "ratio": 0.5
-  },
-  {
     "date": "2026-09-09",
     "verdict": "AVOID",
     "vix": 15.72,
@@ -717,6 +705,18 @@
     "hy_spread": 3.77,
     "us10y": 4.85,
     "wti": 83.08,
+    "ratio": 0.4
+  },
+  {
+    "date": "2026-12-01",
+    "verdict": "WAIT",
+    "vix": 20.48,
+    "sp500": 7344.73,
+    "fg_score": 33,
+    "skew": 148.46,
+    "hy_spread": 3.68,
+    "us10y": 4.94,
+    "wti": 83.43,
     "ratio": 0.4
   }
 ]
