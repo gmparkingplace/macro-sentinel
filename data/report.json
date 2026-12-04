@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "data": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "indices": {
       "sp500": {
         "close": 7405.98,
@@ -22,10 +22,10 @@
         "pct_52w": 56.2
       },
       "vix": {
-        "close": 18.46,
-        "prev_close": 18.38,
-        "change_pct": 0.44,
-        "pct_52w": 19.1
+        "close": 20.26,
+        "prev_close": 18.46,
+        "change_pct": 9.75,
+        "pct_52w": 25.8
       }
     },
     "rates": {
@@ -50,10 +50,10 @@
     },
     "spreads": {
       "us2s10s": {
-        "value": 0.21,
-        "date": "2026-12-02",
-        "change_pct": -4.55,
-        "prev_value": 0.22
+        "value": 0.22,
+        "date": "2026-12-03",
+        "change_pct": 4.76,
+        "prev_value": 0.21
       },
       "us5s30s": {
         "value": null,
@@ -80,42 +80,42 @@
         "prev_value": 124.1034
       },
       "usdkrw": {
-        "close": 1318.06,
-        "prev_close": 1327.48,
-        "change_pct": -0.71,
-        "pct_52w": 0.3
+        "close": 1321.18,
+        "prev_close": 1325.58,
+        "change_pct": -0.33,
+        "pct_52w": 2.7
       },
       "usdjpy": {
-        "close": 160.87,
-        "prev_close": 160.71,
-        "change_pct": 0.1,
-        "pct_52w": 73.4
+        "close": 161.11,
+        "prev_close": 160.58,
+        "change_pct": 0.33,
+        "pct_52w": 75.5
       },
       "eurusd": {
         "close": 1.08,
-        "prev_close": 1.09,
-        "change_pct": -0.92,
-        "pct_52w": -0.9
+        "prev_close": 1.08,
+        "change_pct": 0.0,
+        "pct_52w": 0.4
       }
     },
     "commodities": {
       "wti": {
-        "close": 84.36,
-        "prev_close": 86.99,
-        "change_pct": -3.02,
-        "pct_52w": 45.6
+        "close": 82.74,
+        "prev_close": 84.36,
+        "change_pct": -1.92,
+        "pct_52w": 43.0
       },
       "gold": {
-        "close": 3757.5,
-        "prev_close": 3679.5,
-        "change_pct": 2.12,
-        "pct_52w": 15.4
+        "close": 3672.9,
+        "prev_close": 3770.9,
+        "change_pct": -2.6,
+        "pct_52w": 11.5
       },
       "copper": {
-        "close": 5.68,
-        "prev_close": 5.59,
-        "change_pct": 1.61,
-        "pct_52w": 31.1
+        "close": 5.58,
+        "prev_close": 5.62,
+        "change_pct": -0.71,
+        "pct_52w": 22.8
       }
     },
     "liquidity": {
@@ -231,12 +231,12 @@
     },
     "sentiment": {
       "fear_greed": {
-        "score": 39,
+        "score": 36,
         "rating": "Fear"
       },
       "skew": {
-        "close": 152.8,
-        "change_pct": 0.0,
+        "close": 155.07,
+        "change_pct": 1.49,
         "signal": "red",
         "combo_signal": "orange",
         "combo_label": "숨겨진경고(VIX↓+Skew↑)"
@@ -276,39 +276,25 @@
     ],
     "news": [
       {
-        "title": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.",
-        "url": "https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories",
+        "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+        "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Thu, 03 Dec 2026 21:29:00 GMT",
-        "title_ko": "Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks."
+        "published": "Fri, 04 Dec 2026 08:11:00 GMT",
+        "title_ko": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor"
       },
       {
-        "title": "How Warren Buffett’s stock-selection strategy can live forever",
-        "url": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+        "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+        "url": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Thu, 03 Dec 2026 20:36:00 GMT",
-        "title_ko": "How Warren Buffett’s stock-selection strategy can live forever"
+        "published": "Fri, 04 Dec 2026 02:34:00 GMT",
+        "title_ko": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut"
       },
       {
-        "title": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.",
-        "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 03 Dec 2026 19:57:00 GMT",
-        "title_ko": "Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000."
-      },
-      {
-        "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+        "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
         "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Thu, 03 Dec 2026 19:57:00 GMT",
-        "title_ko": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is."
-      },
-      {
-        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-        "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-        "source": "CNBC",
-        "published": "Thu, 03 Dec 2026 21:13:49 GMT",
-        "title_ko": "Trump says he received phone call from Warsh ahead of Fed meeting"
+        "published": "Fri, 04 Dec 2026 00:17:00 GMT",
+        "title_ko": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is."
       },
       {
         "title": "The big November jobs report will be released Friday. Here's what to expect",
@@ -318,11 +304,11 @@
         "title_ko": "The big November jobs report will be released Friday. Here's what to expect"
       },
       {
-        "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-        "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+        "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+        "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
         "source": "CNBC",
-        "published": "Thu, 03 Dec 2026 19:08:31 GMT",
-        "title_ko": "Regulator wants to rein in prediction markets' incentive programs, marketing practices"
+        "published": "Thu, 03 Dec 2026 22:50:01 GMT",
+        "title_ko": "Trump says he received phone call from Warsh ahead of Fed meeting"
       },
       {
         "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
@@ -332,11 +318,11 @@
         "title_ko": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto"
       },
       {
-        "title": "Tech companies give markets a scare about encryption. What investors need to know",
-        "url": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+        "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+        "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
         "source": "CNBC",
-        "published": "Thu, 03 Dec 2026 14:13:57 GMT",
-        "title_ko": "Tech companies give markets a scare about encryption. What investors need to know"
+        "published": "Fri, 04 Dec 2026 01:49:17 GMT",
+        "title_ko": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies"
       }
     ]
   },
@@ -354,8 +340,8 @@
     "unemployment": "green",
     "oil": "yellow",
     "gdp": "green",
-    "gold_signal": "red",
-    "copper": "green",
+    "gold_signal": "yellow",
+    "copper": "yellow",
     "ism_mfg": "red",
     "ism_svc": "yellow",
     "contrarian_signal": null,
@@ -363,10 +349,9 @@
     "verdict": "WAIT",
     "stagflation_risk": false,
     "override_reason": [
-      "숨겨진경고: VIX 18.5(낮음)+Skew 153(높음)",
-      "Gold 극단 위험회피 $3758"
+      "숨겨진경고: VIX 20.3(낮음)+Skew 155(높음)"
     ],
-    "ratio": 0.5
+    "ratio": 0.475
   },
   "analysis": {
     "section0_summary": "분석 생성 실패",
