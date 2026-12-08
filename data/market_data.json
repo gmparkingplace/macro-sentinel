@@ -1,55 +1,55 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "indices": {
     "sp500": {
-      "close": 7297.07,
-      "prev_close": 7405.98,
-      "change_pct": -1.47,
-      "pct_52w": 64.2
+      "close": 7222.54,
+      "prev_close": 7297.07,
+      "change_pct": -1.02,
+      "pct_52w": 59.3
     },
     "nasdaq100": {
-      "close": 26895.39,
-      "prev_close": 27610.99,
-      "change_pct": -2.59,
-      "pct_52w": 47.6
+      "close": 26454.18,
+      "prev_close": 26895.39,
+      "change_pct": -1.64,
+      "pct_52w": 42.4
     },
     "russell": {
-      "close": 2772.9,
-      "prev_close": 2778.7,
-      "change_pct": -0.21,
-      "pct_52w": 55.3
+      "close": 2725.26,
+      "prev_close": 2772.91,
+      "change_pct": -1.72,
+      "pct_52w": 48.2
     },
     "vix": {
-      "close": 21.67,
-      "prev_close": 18.46,
-      "change_pct": 17.39,
-      "pct_52w": 31.1
+      "close": 23.26,
+      "prev_close": 23.26,
+      "change_pct": 0.0,
+      "pct_52w": 37.1
     }
   },
   "rates": {
     "us2y": {
-      "value": 4.86,
-      "date": "2026-12-03",
-      "change_pct": 0.0,
+      "value": 4.79,
+      "date": "2026-12-04",
+      "change_pct": -1.44,
       "prev_value": 4.86
     },
     "us10y": {
-      "value": 5.08,
-      "date": "2026-12-03",
-      "change_pct": 0.2,
-      "prev_value": 5.07
+      "value": 5.01,
+      "date": "2026-12-04",
+      "change_pct": -1.38,
+      "prev_value": 5.08
     },
     "tips10y": {
-      "value": 2.95,
-      "date": "2026-12-03",
-      "change_pct": 1.37,
-      "prev_value": 2.91
+      "value": 2.9,
+      "date": "2026-12-04",
+      "change_pct": -1.69,
+      "prev_value": 2.95
     }
   },
   "spreads": {
     "us2s10s": {
       "value": 0.22,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "change_pct": 0.0,
       "prev_value": 0.22
     },
@@ -58,62 +58,62 @@
       "date": null
     },
     "hy_spread": {
-      "value": 3.48,
-      "date": "2026-12-03",
-      "change_pct": 0.0,
+      "value": 3.55,
+      "date": "2026-12-04",
+      "change_pct": 2.01,
       "prev_value": 3.48
     },
     "fra_ois": {
       "value": 3.88,
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "change_pct": 0.0,
       "prev_value": 3.88
     }
   },
   "fx": {
     "dxy": {
-      "value": 123.9881,
-      "date": "2026-11-27",
-      "change_pct": -0.09,
-      "prev_value": 124.1034
+      "value": 124.5892,
+      "date": "2026-12-04",
+      "change_pct": -0.02,
+      "prev_value": 124.6154
     },
     "usdkrw": {
-      "close": 1322.7,
-      "prev_close": 1316.39,
-      "change_pct": 0.48,
-      "pct_52w": 3.5
+      "close": 1321.97,
+      "prev_close": 1315.91,
+      "change_pct": 0.46,
+      "pct_52w": 4.8
     },
     "usdjpy": {
-      "close": 160.93,
-      "prev_close": 160.58,
-      "change_pct": 0.22,
-      "pct_52w": 73.9
+      "close": 160.52,
+      "prev_close": 160.74,
+      "change_pct": -0.14,
+      "pct_52w": 70.4
     },
     "eurusd": {
-      "close": 1.08,
+      "close": 1.09,
       "prev_close": 1.08,
-      "change_pct": 0.0,
-      "pct_52w": 0.7
+      "change_pct": 0.93,
+      "pct_52w": 8.8
     }
   },
   "commodities": {
     "wti": {
-      "close": 83.07,
-      "prev_close": 84.36,
-      "change_pct": -1.53,
-      "pct_52w": 43.6
+      "close": 81.97,
+      "prev_close": 81.59,
+      "change_pct": 0.47,
+      "pct_52w": 41.8
     },
     "gold": {
-      "close": 3820.1,
-      "prev_close": 3770.9,
-      "change_pct": 1.3,
-      "pct_52w": 18.3
+      "close": 3802.2,
+      "prev_close": 3784.8,
+      "change_pct": 0.46,
+      "pct_52w": 17.4
     },
     "copper": {
-      "close": 5.68,
-      "prev_close": 5.62,
-      "change_pct": 1.07,
-      "pct_52w": 29.0
+      "close": 5.62,
+      "prev_close": 5.47,
+      "change_pct": 2.74,
+      "pct_52w": 25.3
     }
   },
   "liquidity": {
@@ -124,10 +124,10 @@
       "prev_value": 6732044.0
     },
     "rrp": {
-      "value": 0.504,
-      "date": "2026-12-04",
-      "change_pct": -46.38,
-      "prev_value": 0.94
+      "value": 0.686,
+      "date": "2026-12-07",
+      "change_pct": 36.11,
+      "prev_value": 0.504
     },
     "m2": {
       "value": 23532.8,
@@ -138,52 +138,52 @@
   },
   "sectors": {
     "tech": {
-      "close": 160.81,
-      "change_pct": -3.76,
-      "change_4w": -0.97,
-      "pct_52w": 44.8
+      "close": 157.23,
+      "change_pct": -2.23,
+      "change_4w": -7.99,
+      "pct_52w": 40.1
     },
     "financials": {
-      "close": 56.45,
-      "change_pct": -0.27,
-      "change_4w": -1.83,
-      "pct_52w": 71.7
+      "close": 56.25,
+      "change_pct": -0.35,
+      "change_4w": -3.0,
+      "pct_52w": 70.2
     },
     "energy": {
-      "close": 62.91,
-      "change_pct": 0.13,
-      "change_4w": 2.08,
-      "pct_52w": 73.8
+      "close": 62.49,
+      "change_pct": -0.67,
+      "change_4w": 0.89,
+      "pct_52w": 72.2
     },
     "utilities": {
-      "close": 44.41,
-      "change_pct": -0.54,
-      "change_4w": 2.56,
-      "pct_52w": 67.0
+      "close": 44.16,
+      "change_pct": -0.56,
+      "change_4w": 0.84,
+      "pct_52w": 63.9
     },
     "healthcare": {
-      "close": 185.38,
-      "change_pct": 1.57,
-      "change_4w": 0.25,
-      "pct_52w": 86.5
+      "close": 185.34,
+      "change_pct": -0.02,
+      "change_4w": -1.59,
+      "pct_52w": 86.4
     },
     "consumer_disc": {
-      "close": 119.95,
-      "change_pct": -0.68,
-      "change_4w": 1.96,
-      "pct_52w": 78.0
+      "close": 117.33,
+      "change_pct": -2.18,
+      "change_4w": -3.04,
+      "pct_52w": 64.6
     },
     "industrials": {
-      "close": 170.65,
-      "change_pct": -0.96,
-      "change_4w": 5.03,
-      "pct_52w": 53.0
+      "close": 166.91,
+      "change_pct": -2.19,
+      "change_4w": -1.17,
+      "pct_52w": 42.7
     },
     "materials": {
-      "close": 52.59,
-      "change_pct": 0.75,
-      "change_4w": 0.5,
-      "pct_52w": 83.1
+      "close": 51.72,
+      "change_pct": -1.65,
+      "change_4w": -2.3,
+      "pct_52w": 75.8
     }
   },
   "macro": {
@@ -229,15 +229,15 @@
   },
   "sentiment": {
     "fear_greed": {
-      "score": 33,
+      "score": 29,
       "rating": "Fear"
     },
     "skew": {
-      "close": 152.23,
-      "change_pct": -1.83,
-      "signal": "red",
-      "combo_signal": "orange",
-      "combo_label": "숨겨진경고(VIX↓+Skew↑)"
+      "close": 146.93,
+      "change_pct": -3.48,
+      "signal": "yellow",
+      "combo_signal": "red",
+      "combo_label": "총체적위기(VIX↑+Skew↑)"
     }
   },
   "calendar": [
@@ -268,53 +268,88 @@
   ],
   "news": [
     {
-      "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-      "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Sat, 05 Dec 2026 02:02:00 GMT",
-      "title_ko": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading."
+      "published": "Tue, 08 Dec 2026 00:27:00 GMT",
+      "title_ko": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours"
     },
     {
-      "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-      "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+      "title": "Two reasons why CoreWeave and other neocloud stocks fell on Monday",
+      "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Fri, 04 Dec 2026 23:38:00 GMT",
-      "title_ko": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors"
+      "published": "Mon, 07 Dec 2026 21:24:00 GMT",
+      "title_ko": "Two reasons why CoreWeave and other neocloud stocks fell on Monday"
     },
     {
-      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "Fri, 04 Dec 2026 23:07:00 GMT",
-      "title_ko": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan"
-    },
-    {
-      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "title": "Treasury yields little changed ahead of Fed’s December meeting",
+      "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html",
       "source": "CNBC",
-      "published": "Fri, 04 Dec 2026 21:11:46 GMT",
-      "title_ko": "10-year Treasury yield slides after unexpected November decline in jobs"
+      "published": "Tue, 08 Dec 2026 07:17:47 GMT",
+      "title_ko": "Treasury yields little changed ahead of Fed’s December meeting"
     },
     {
-      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
-      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+      "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
       "source": "CNBC",
-      "published": "Fri, 04 Dec 2026 21:05:59 GMT",
-      "title_ko": "CFTC finalizes rules for reviewing prediction-market event contracts"
+      "published": "Mon, 07 Dec 2026 18:39:32 GMT",
+      "title_ko": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers"
     },
     {
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+      "url": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
       "source": "CNBC",
-      "published": "Fri, 04 Dec 2026 15:52:20 GMT",
-      "title_ko": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed"
+      "published": "Tue, 08 Dec 2026 04:22:53 GMT",
+      "title_ko": "China’s November import growth hit five-year high, outpacing exports for second month"
     },
     {
-      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "title": "Australia charges man who allegedly hired private investigator to spy for China",
+      "url": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
       "source": "CNBC",
-      "published": "Fri, 04 Dec 2026 19:49:21 GMT",
-      "title_ko": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce"
+      "published": "Tue, 08 Dec 2026 04:02:20 GMT",
+      "title_ko": "Australia charges man who allegedly hired private investigator to spy for China"
+    },
+    {
+      "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+      "source": "CNBC",
+      "published": "Tue, 08 Dec 2026 00:55:47 GMT",
+      "title_ko": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next"
+    },
+    {
+      "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "source": "CNBC",
+      "published": "Tue, 08 Dec 2026 04:08:35 GMT",
+      "title_ko": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows"
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "source": "CNBC",
+      "published": "Mon, 07 Dec 2026 20:42:19 GMT",
+      "title_ko": "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
+    },
+    {
+      "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+      "source": "CNBC",
+      "published": "Mon, 07 Dec 2026 19:53:26 GMT",
+      "title_ko": "Bitcoin volatility surpasses FTX collapse turmoil"
+    },
+    {
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "source": "CNBC",
+      "published": "Mon, 07 Dec 2026 19:47:37 GMT",
+      "title_ko": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks"
+    },
+    {
+      "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+      "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+      "source": "CNBC",
+      "published": "Tue, 08 Dec 2026 01:46:07 GMT",
+      "title_ko": "CNBC's The China Connection newsletter: The rising dilemma for global companies"
     }
   ]
 }
