@@ -1,71 +1,71 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "indices": {
     "sp500": {
-      "close": 7257.08,
-      "prev_close": 7222.54,
-      "change_pct": 0.48,
-      "pct_52w": 61.5
+      "close": 7258.07,
+      "prev_close": 7257.08,
+      "change_pct": 0.01,
+      "pct_52w": 61.6
     },
     "nasdaq100": {
-      "close": 26691.38,
-      "prev_close": 26454.18,
-      "change_pct": 0.9,
-      "pct_52w": 45.2
+      "close": 26852.44,
+      "prev_close": 26691.38,
+      "change_pct": 0.6,
+      "pct_52w": 47.1
     },
     "russell": {
-      "close": 2716.49,
-      "prev_close": 2725.26,
-      "change_pct": -0.32,
-      "pct_52w": 46.9
+      "close": 2734.86,
+      "prev_close": 2716.49,
+      "change_pct": 0.68,
+      "pct_52w": 49.6
     },
     "vix": {
-      "close": 21.83,
-      "prev_close": 23.26,
-      "change_pct": -6.15,
-      "pct_52w": 31.7
+      "close": 21.54,
+      "prev_close": 20.73,
+      "change_pct": 3.91,
+      "pct_52w": 30.6
     }
   },
   "rates": {
     "us2y": {
-      "value": 4.79,
-      "date": "2026-12-07",
-      "change_pct": 0.0,
+      "value": 4.83,
+      "date": "2026-12-08",
+      "change_pct": 0.84,
       "prev_value": 4.79
     },
     "us10y": {
       "value": 5.01,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "change_pct": 0.0,
       "prev_value": 5.01
     },
     "tips10y": {
-      "value": 2.89,
-      "date": "2026-12-07",
-      "change_pct": -0.34,
-      "prev_value": 2.9
+      "value": 2.88,
+      "date": "2026-12-08",
+      "change_pct": -0.35,
+      "prev_value": 2.89
     }
   },
   "spreads": {
     "us2s10s": {
-      "value": 0.18,
-      "date": "2026-12-08",
-      "change_pct": -18.18,
-      "prev_value": 0.22
+      "value": 0.14,
+      "date": "2026-12-09",
+      "change_pct": -22.22,
+      "prev_value": 0.18
     },
     "us5s30s": {
       "value": null,
       "date": null
     },
     "hy_spread": {
-      "value": 3.63,
-      "date": "2026-12-07",
-      "change_pct": 2.25,
-      "prev_value": 3.55
+      "value": 3.6,
+      "date": "2026-12-08",
+      "change_pct": -0.83,
+      "prev_value": 3.63
     },
     "fra_ois": {
       "value": 3.88,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "change_pct": 0.0,
       "prev_value": 3.88
     }
@@ -78,16 +78,16 @@
       "prev_value": 124.6154
     },
     "usdkrw": {
-      "close": 1320.22,
-      "prev_close": 1311.71,
-      "change_pct": 0.65,
-      "pct_52w": 4.2
+      "close": 1321.33,
+      "prev_close": 1317.26,
+      "change_pct": 0.31,
+      "pct_52w": 4.6
     },
     "usdjpy": {
-      "close": 161.3,
-      "prev_close": 160.33,
-      "change_pct": 0.61,
-      "pct_52w": 77.1
+      "close": 161.15,
+      "prev_close": 160.73,
+      "change_pct": 0.26,
+      "pct_52w": 75.8
     },
     "eurusd": {
       "close": 1.09,
@@ -98,22 +98,22 @@
   },
   "commodities": {
     "wti": {
-      "close": 82.44,
-      "prev_close": 82.29,
-      "change_pct": 0.18,
-      "pct_52w": 42.6
+      "close": 82.18,
+      "prev_close": 82.01,
+      "change_pct": 0.21,
+      "pct_52w": 42.2
     },
     "gold": {
-      "close": 3781.5,
-      "prev_close": 3797.1,
-      "change_pct": -0.41,
-      "pct_52w": 16.5
+      "close": 3802.1,
+      "prev_close": 3801.8,
+      "change_pct": 0.01,
+      "pct_52w": 17.4
     },
     "copper": {
-      "close": 5.61,
-      "prev_close": 5.5,
-      "change_pct": 2.0,
-      "pct_52w": 24.7
+      "close": 5.64,
+      "prev_close": 5.58,
+      "change_pct": 1.08,
+      "pct_52w": 26.5
     }
   },
   "liquidity": {
@@ -124,10 +124,10 @@
       "prev_value": 6732044.0
     },
     "rrp": {
-      "value": 0.481,
-      "date": "2026-12-08",
-      "change_pct": -29.88,
-      "prev_value": 0.686
+      "value": 0.281,
+      "date": "2026-12-09",
+      "change_pct": -41.58,
+      "prev_value": 0.481
     },
     "m2": {
       "value": 23532.8,
@@ -138,52 +138,52 @@
   },
   "sectors": {
     "tech": {
-      "close": 159.55,
-      "change_pct": 1.48,
-      "change_4w": -6.63,
-      "pct_52w": 43.1
+      "close": 160.87,
+      "change_pct": 0.83,
+      "change_4w": -4.76,
+      "pct_52w": 44.9
     },
     "financials": {
-      "close": 56.37,
-      "change_pct": 0.21,
-      "change_4w": -2.79,
-      "pct_52w": 71.1
+      "close": 56.2,
+      "change_pct": -0.3,
+      "change_4w": -3.59,
+      "pct_52w": 69.8
     },
     "energy": {
-      "close": 62.66,
-      "change_pct": 0.27,
-      "change_4w": 1.16,
-      "pct_52w": 72.9
+      "close": 62.82,
+      "change_pct": 0.26,
+      "change_4w": 0.98,
+      "pct_52w": 73.4
     },
     "utilities": {
       "close": 43.72,
-      "change_pct": -1.0,
-      "change_4w": -0.16,
+      "change_pct": 0.0,
+      "change_4w": -0.02,
       "pct_52w": 58.4
     },
     "healthcare": {
-      "close": 185.1,
-      "change_pct": -0.13,
-      "change_4w": -1.72,
-      "pct_52w": 86.0
+      "close": 183.81,
+      "change_pct": -0.7,
+      "change_4w": -2.68,
+      "pct_52w": 83.5
     },
     "consumer_disc": {
-      "close": 117.19,
-      "change_pct": -0.12,
-      "change_4w": -3.16,
-      "pct_52w": 63.8
+      "close": 116.71,
+      "change_pct": -0.41,
+      "change_4w": -3.59,
+      "pct_52w": 61.4
     },
     "industrials": {
-      "close": 166.77,
-      "change_pct": -0.08,
-      "change_4w": -1.26,
-      "pct_52w": 42.3
+      "close": 168.58,
+      "change_pct": 1.09,
+      "change_4w": -0.09,
+      "pct_52w": 47.0
     },
     "materials": {
-      "close": 51.13,
-      "change_pct": -1.14,
-      "change_4w": -3.42,
-      "pct_52w": 71.0
+      "close": 51.78,
+      "change_pct": 1.27,
+      "change_4w": -2.02,
+      "pct_52w": 76.3
     }
   },
   "macro": {
@@ -229,12 +229,12 @@
   },
   "sentiment": {
     "fear_greed": {
-      "score": 31,
+      "score": 32,
       "rating": "Fear"
     },
     "skew": {
-      "close": 145.27,
-      "change_pct": -1.13,
+      "close": 137.02,
+      "change_pct": -5.68,
       "signal": "yellow",
       "combo_signal": "orange",
       "combo_label": "숨겨진경고(VIX↓+Skew↑)"
@@ -268,81 +268,60 @@
   ],
   "news": [
     {
-      "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-      "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+      "title": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference.",
+      "url": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Tue, 08 Dec 2026 22:24:00 GMT",
-      "title_ko": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration."
+      "published": "Thu, 10 Dec 2026 10:09:00 GMT",
+      "title_ko": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh’s Fed press conference."
     },
     {
-      "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "title": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
+      "url": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Tue, 08 Dec 2026 22:20:00 GMT",
-      "title_ko": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
+      "published": "Thu, 10 Dec 2026 10:03:00 GMT",
+      "title_ko": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million"
     },
     {
-      "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "Tue, 08 Dec 2026 22:16:00 GMT",
-      "title_ko": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter"
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
       "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 03:01:08 GMT",
-      "title_ko": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts"
+      "published": "Wed, 09 Dec 2026 21:38:45 GMT",
+      "title_ko": "The closely watched CPI inflation report will be released Thursday. Here's what to expect"
     },
     {
-      "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
-      "url": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
       "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 06:24:15 GMT",
-      "title_ko": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions"
+      "published": "Wed, 09 Dec 2026 22:10:57 GMT",
+      "title_ko": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference"
     },
     {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+      "url": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
       "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 02:19:47 GMT",
-      "title_ko": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
+      "published": "Thu, 10 Dec 2026 09:16:23 GMT",
+      "title_ko": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war"
     },
     {
-      "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-      "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+      "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
+      "url": "https://www.cnbc.com/2026/12/10/gold-price-outlook-2027.html",
       "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 00:43:18 GMT",
-      "title_ko": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing"
+      "published": "Thu, 10 Dec 2026 09:51:53 GMT",
+      "title_ko": "Gold is heading for its worst year since 2013 with market looking for a bottom"
     },
     {
-      "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-      "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html",
+      "title": "How Lowe's plans to gain more market share in a slow housing market",
+      "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
       "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 04:12:45 GMT",
-      "title_ko": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges"
+      "published": "Wed, 09 Dec 2026 22:00:43 GMT",
+      "title_ko": "How Lowe's plans to gain more market share in a slow housing market"
     },
     {
-      "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-      "url": "https://www.cnbc.com/2026/12/09/china-inflation-consumer-demand-producer-prices-.html",
+      "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+      "url": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
       "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 04:59:38 GMT",
-      "title_ko": "China's inflation boost is losing steam as economists warn of return to producer deflation next year"
-    },
-    {
-      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "source": "CNBC",
-      "published": "Wed, 09 Dec 2026 03:22:14 GMT",
-      "title_ko": "Chinese CEO charged with conspiracy to divert Nvidia tech to China"
-    },
-    {
-      "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-      "url": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
-      "source": "CNBC",
-      "published": "Tue, 08 Dec 2026 21:49:12 GMT",
-      "title_ko": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns"
+      "published": "Wed, 09 Dec 2026 20:11:45 GMT",
+      "title_ko": "The Fed comes out more hawkish — plus, we're making 2 price target hikes"
     }
   ]
 }
