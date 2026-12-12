@@ -1,74 +1,74 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "data": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "indices": {
       "sp500": {
-        "close": 7046.57,
-        "prev_close": 7258.07,
-        "change_pct": -2.91,
-        "pct_52w": 47.8
+        "close": 7066.17,
+        "prev_close": 7046.57,
+        "change_pct": 0.28,
+        "pct_52w": 49.0
       },
       "nasdaq100": {
-        "close": 25980.12,
-        "prev_close": 26852.44,
-        "change_pct": -3.25,
-        "pct_52w": 36.8
+        "close": 26312.85,
+        "prev_close": 25980.12,
+        "change_pct": 1.28,
+        "pct_52w": 40.7
       },
       "russell": {
-        "close": 2653.03,
-        "prev_close": 2734.86,
-        "change_pct": -2.99,
-        "pct_52w": 37.3
+        "close": 2646.16,
+        "prev_close": 2653.03,
+        "change_pct": -0.26,
+        "pct_52w": 36.3
       },
       "vix": {
-        "close": 25.43,
+        "close": 23.25,
         "prev_close": 26.23,
-        "change_pct": -3.05,
-        "pct_52w": 45.2
+        "change_pct": -11.36,
+        "pct_52w": 37.0
       }
     },
     "rates": {
       "us2y": {
         "value": 4.78,
-        "date": "2026-12-09",
-        "change_pct": -1.04,
-        "prev_value": 4.83
+        "date": "2026-12-10",
+        "change_pct": 0.0,
+        "prev_value": 4.78
       },
       "us10y": {
-        "value": 4.92,
-        "date": "2026-12-09",
-        "change_pct": -1.8,
-        "prev_value": 5.01
+        "value": 4.93,
+        "date": "2026-12-10",
+        "change_pct": 0.2,
+        "prev_value": 4.92
       },
       "tips10y": {
-        "value": 2.81,
-        "date": "2026-12-09",
-        "change_pct": -2.43,
-        "prev_value": 2.88
+        "value": 2.8,
+        "date": "2026-12-10",
+        "change_pct": -0.36,
+        "prev_value": 2.81
       }
     },
     "spreads": {
       "us2s10s": {
-        "value": 0.15,
-        "date": "2026-12-10",
-        "change_pct": 7.14,
-        "prev_value": 0.14
+        "value": 0.14,
+        "date": "2026-12-11",
+        "change_pct": -6.67,
+        "prev_value": 0.15
       },
       "us5s30s": {
         "value": null,
         "date": null
       },
       "hy_spread": {
-        "value": 3.65,
-        "date": "2026-12-09",
-        "change_pct": 1.39,
-        "prev_value": 3.6
+        "value": 3.76,
+        "date": "2026-12-10",
+        "change_pct": 3.01,
+        "prev_value": 3.65
       },
       "fra_ois": {
-        "value": 3.88,
-        "date": "2026-12-09",
-        "change_pct": 0.0,
+        "value": 4.13,
+        "date": "2026-12-10",
+        "change_pct": 6.44,
         "prev_value": 3.88
       }
     },
@@ -80,42 +80,42 @@
         "prev_value": 124.6154
       },
       "usdkrw": {
-        "close": 1323.68,
-        "prev_close": 1317.1,
-        "change_pct": 0.5,
+        "close": 1323.7,
+        "prev_close": 1325.91,
+        "change_pct": -0.17,
         "pct_52w": 5.4
       },
       "usdjpy": {
-        "close": 161.23,
+        "close": 161.56,
         "prev_close": 161.09,
-        "change_pct": 0.09,
-        "pct_52w": 76.5
+        "change_pct": 0.29,
+        "pct_52w": 79.3
       },
       "eurusd": {
         "close": 1.08,
         "prev_close": 1.09,
         "change_pct": -0.92,
-        "pct_52w": 2.9
+        "pct_52w": 2.8
       }
     },
     "commodities": {
       "wti": {
-        "close": 77.15,
+        "close": 77.2,
         "prev_close": 81.91,
-        "change_pct": -5.81,
+        "change_pct": -5.75,
         "pct_52w": 34.4
       },
       "gold": {
-        "close": 3759.4,
+        "close": 3743.7,
         "prev_close": 3745.8,
-        "change_pct": 0.36,
-        "pct_52w": 15.5
+        "change_pct": -0.06,
+        "pct_52w": 14.7
       },
       "copper": {
-        "close": 5.55,
+        "close": 5.39,
         "prev_close": 5.47,
-        "change_pct": 1.46,
-        "pct_52w": 21.0
+        "change_pct": -1.46,
+        "pct_52w": 11.1
       }
     },
     "liquidity": {
@@ -126,10 +126,10 @@
         "prev_value": 6737773.0
       },
       "rrp": {
-        "value": 2.645,
-        "date": "2026-12-10",
-        "change_pct": 841.28,
-        "prev_value": 0.281
+        "value": 0.376,
+        "date": "2026-12-11",
+        "change_pct": -85.78,
+        "prev_value": 2.645
       },
       "m2": {
         "value": 23532.8,
@@ -140,52 +140,52 @@
     },
     "sectors": {
       "tech": {
-        "close": 154.2,
-        "change_pct": -4.15,
-        "change_4w": -11.56,
-        "pct_52w": 36.2
+        "close": 156.07,
+        "change_pct": 1.21,
+        "change_4w": -10.19,
+        "pct_52w": 38.6
       },
       "financials": {
-        "close": 54.67,
-        "change_pct": -2.72,
-        "change_4w": -6.75,
-        "pct_52w": 57.7
+        "close": 54.31,
+        "change_pct": -0.66,
+        "change_4w": -6.7,
+        "pct_52w": 54.9
       },
       "energy": {
-        "close": 61.79,
-        "change_pct": -1.64,
-        "change_4w": -2.49,
-        "pct_52w": 69.7
+        "close": 58.82,
+        "change_pct": -4.81,
+        "change_4w": -8.57,
+        "pct_52w": 58.9
       },
       "utilities": {
-        "close": 42.88,
-        "change_pct": -1.92,
-        "change_4w": -2.15,
-        "pct_52w": 47.9
+        "close": 41.81,
+        "change_pct": -2.5,
+        "change_4w": -4.57,
+        "pct_52w": 34.6
       },
       "healthcare": {
-        "close": 179.64,
-        "change_pct": -2.27,
-        "change_4w": -4.93,
-        "pct_52w": 75.4
+        "close": 179.46,
+        "change_pct": -0.1,
+        "change_4w": -4.46,
+        "pct_52w": 75.0
       },
       "consumer_disc": {
-        "close": 114.36,
-        "change_pct": -2.01,
-        "change_4w": -5.48,
-        "pct_52w": 49.3
+        "close": 115.27,
+        "change_pct": 0.8,
+        "change_4w": -4.31,
+        "pct_52w": 54.0
       },
       "industrials": {
-        "close": 162.46,
-        "change_pct": -3.63,
-        "change_4w": -4.98,
-        "pct_52w": 30.0
+        "close": 163.53,
+        "change_pct": 0.66,
+        "change_4w": -3.49,
+        "pct_52w": 33.0
       },
       "materials": {
-        "close": 49.75,
-        "change_pct": -3.92,
-        "change_4w": -6.17,
-        "pct_52w": 56.1
+        "close": 49.86,
+        "change_pct": 0.22,
+        "change_4w": -4.74,
+        "pct_52w": 55.4
       }
     },
     "macro": {
@@ -231,12 +231,12 @@
     },
     "sentiment": {
       "fear_greed": {
-        "score": 24,
-        "rating": "Extreme Fear"
+        "score": 28,
+        "rating": "Fear"
       },
       "skew": {
-        "close": 140.11,
-        "change_pct": 2.26,
+        "close": 140.92,
+        "change_pct": 0.58,
         "signal": "yellow",
         "combo_signal": "red",
         "combo_label": "총체적위기(VIX↑+Skew↑)"
@@ -264,95 +264,60 @@
     ],
     "news": [
       {
-        "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-        "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+        "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+        "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 11:51:00 GMT",
-        "title_ko": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so."
+        "published": "Fri, 11 Dec 2026 22:33:00 GMT",
+        "title_ko": "19 stocks that were up at least 5% as the S&P 500 sank this week"
       },
       {
-        "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
-        "url": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+        "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+        "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 11:47:00 GMT",
-        "title_ko": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns"
+        "published": "Fri, 11 Dec 2026 22:08:00 GMT",
+        "title_ko": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began"
       },
       {
-        "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
-        "url": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+        "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
+        "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Fri, 11 Dec 2026 11:24:00 GMT",
-        "title_ko": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow"
+        "published": "Fri, 11 Dec 2026 21:41:00 GMT",
+        "title_ko": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear"
       },
       {
-        "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-        "url": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 10 Dec 2026 23:32:00 GMT",
-        "title_ko": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out"
-      },
-      {
-        "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-        "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 10 Dec 2026 22:41:00 GMT",
-        "title_ko": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return"
-      },
-      {
-        "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-        "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+        "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+        "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
         "source": "CNBC",
-        "published": "Fri, 11 Dec 2026 10:43:59 GMT",
-        "title_ko": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+        "published": "Sat, 12 Dec 2026 11:05:01 GMT",
+        "title_ko": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen"
       },
       {
         "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
         "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
         "source": "CNBC",
-        "published": "Fri, 11 Dec 2026 11:34:51 GMT",
+        "published": "Fri, 11 Dec 2026 15:29:07 GMT",
         "title_ko": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates"
       },
       {
-        "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-        "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+        "title": "Meta soars in a tough week for the market. What's going right there",
+        "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
         "source": "CNBC",
-        "published": "Thu, 10 Dec 2026 21:12:47 GMT",
-        "title_ko": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner"
+        "published": "Fri, 11 Dec 2026 19:23:22 GMT",
+        "title_ko": "Meta soars in a tough week for the market. What's going right there"
       },
       {
-        "title": "Michigan auto industry under pressure from China, Southern states",
-        "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+        "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+        "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
         "source": "CNBC",
-        "published": "Thu, 10 Dec 2026 21:00:01 GMT",
-        "title_ko": "Michigan auto industry under pressure from China, Southern states"
+        "published": "Fri, 11 Dec 2026 20:23:20 GMT",
+        "title_ko": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue"
       },
       {
-        "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-        "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html",
+        "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+        "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
         "source": "CNBC",
-        "published": "Thu, 10 Dec 2026 18:22:39 GMT",
-        "title_ko": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates"
-      },
-      {
-        "title": "Nvidia’s China problem: A map through the indictments",
-        "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-        "source": "CNBC",
-        "published": "Thu, 10 Dec 2026 17:31:32 GMT",
-        "title_ko": "Nvidia’s China problem: A map through the indictments"
-      },
-      {
-        "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-        "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-        "source": "CNBC",
-        "published": "Thu, 10 Dec 2026 20:59:16 GMT",
-        "title_ko": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities"
-      },
-      {
-        "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-        "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
-        "source": "CNBC",
-        "published": "Thu, 10 Dec 2026 19:35:59 GMT",
-        "title_ko": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know"
+        "published": "Fri, 11 Dec 2026 19:52:02 GMT",
+        "title_ko": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes"
       }
     ]
   },
@@ -371,17 +336,15 @@
     "oil": "yellow",
     "gdp": "green",
     "gold_signal": "yellow",
-    "copper": "green",
+    "copper": "yellow",
     "ism_mfg": "red",
     "ism_svc": "yellow",
     "contrarian_signal": null,
     "overall": "yellow",
     "verdict": "WAIT",
     "stagflation_risk": false,
-    "override_reason": [
-      "VIX 25.4 >= 24"
-    ],
-    "ratio": 0.35
+    "override_reason": [],
+    "ratio": 0.325
   },
   "analysis": {
     "section0_summary": "분석 생성 실패",
