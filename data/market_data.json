@@ -1,119 +1,119 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-15",
   "indices": {
     "sp500": {
-      "close": 7066.17,
-      "prev_close": 7046.57,
-      "change_pct": 0.28,
-      "pct_52w": 49.0
+      "close": 6976.14,
+      "prev_close": 6984.58,
+      "change_pct": -0.12,
+      "pct_52w": 43.2
     },
     "nasdaq100": {
-      "close": 26312.85,
-      "prev_close": 25980.12,
-      "change_pct": 1.28,
-      "pct_52w": 40.7
+      "close": 26115.32,
+      "prev_close": 25951.63,
+      "change_pct": 0.63,
+      "pct_52w": 38.4
     },
     "russell": {
-      "close": 2646.16,
-      "prev_close": 2653.03,
+      "close": 2613.85,
+      "prev_close": 2620.58,
       "change_pct": -0.26,
-      "pct_52w": 36.3
+      "pct_52w": 31.4
     },
     "vix": {
-      "close": 23.25,
-      "prev_close": 26.23,
-      "change_pct": -11.36,
-      "pct_52w": 37.0
+      "close": 24.73,
+      "prev_close": 24.61,
+      "change_pct": 0.49,
+      "pct_52w": 42.6
     }
   },
   "rates": {
     "us2y": {
-      "value": 4.78,
-      "date": "2026-12-10",
-      "change_pct": 0.0,
+      "value": 4.74,
+      "date": "2026-12-11",
+      "change_pct": -0.84,
       "prev_value": 4.78
     },
     "us10y": {
-      "value": 4.93,
-      "date": "2026-12-10",
-      "change_pct": 0.2,
-      "prev_value": 4.92
+      "value": 4.88,
+      "date": "2026-12-11",
+      "change_pct": -1.01,
+      "prev_value": 4.93
     },
     "tips10y": {
-      "value": 2.8,
-      "date": "2026-12-10",
+      "value": 2.79,
+      "date": "2026-12-11",
       "change_pct": -0.36,
-      "prev_value": 2.81
+      "prev_value": 2.8
     }
   },
   "spreads": {
     "us2s10s": {
       "value": 0.14,
-      "date": "2026-12-11",
-      "change_pct": -6.67,
-      "prev_value": 0.15
+      "date": "2026-12-14",
+      "change_pct": 0.0,
+      "prev_value": 0.14
     },
     "us5s30s": {
       "value": null,
       "date": null
     },
     "hy_spread": {
-      "value": 3.76,
-      "date": "2026-12-10",
-      "change_pct": 3.01,
-      "prev_value": 3.65
+      "value": 3.8,
+      "date": "2026-12-11",
+      "change_pct": 1.06,
+      "prev_value": 3.76
     },
     "fra_ois": {
       "value": 4.13,
-      "date": "2026-12-10",
-      "change_pct": 6.44,
-      "prev_value": 3.88
+      "date": "2026-12-14",
+      "change_pct": 0.0,
+      "prev_value": 4.13
     }
   },
   "fx": {
     "dxy": {
-      "value": 124.5892,
-      "date": "2026-12-04",
-      "change_pct": -0.02,
-      "prev_value": 124.6154
+      "value": 125.1602,
+      "date": "2026-12-11",
+      "change_pct": -0.03,
+      "prev_value": 125.2032
     },
     "usdkrw": {
-      "close": 1323.7,
-      "prev_close": 1325.91,
-      "change_pct": -0.17,
-      "pct_52w": 5.4
+      "close": 1340.07,
+      "prev_close": 1323.32,
+      "change_pct": 1.27,
+      "pct_52w": 11.3
     },
     "usdjpy": {
-      "close": 161.56,
-      "prev_close": 161.09,
-      "change_pct": 0.29,
-      "pct_52w": 79.3
+      "close": 161.94,
+      "prev_close": 161.41,
+      "change_pct": 0.33,
+      "pct_52w": 82.6
     },
     "eurusd": {
       "close": 1.08,
-      "prev_close": 1.09,
-      "change_pct": -0.92,
-      "pct_52w": 2.8
+      "prev_close": 1.08,
+      "change_pct": 0.0,
+      "pct_52w": 5.5
     }
   },
   "commodities": {
     "wti": {
-      "close": 77.2,
-      "prev_close": 81.91,
-      "change_pct": -5.75,
-      "pct_52w": 34.4
+      "close": 76.15,
+      "prev_close": 77.52,
+      "change_pct": -1.77,
+      "pct_52w": 32.8
     },
     "gold": {
-      "close": 3743.7,
-      "prev_close": 3745.8,
-      "change_pct": -0.06,
-      "pct_52w": 14.7
+      "close": 3716.8,
+      "prev_close": 3689.6,
+      "change_pct": 0.74,
+      "pct_52w": 13.5
     },
     "copper": {
-      "close": 5.39,
-      "prev_close": 5.47,
-      "change_pct": -1.46,
-      "pct_52w": 11.1
+      "close": 5.31,
+      "prev_close": 5.24,
+      "change_pct": 1.34,
+      "pct_52w": 4.7
     }
   },
   "liquidity": {
@@ -124,10 +124,10 @@
       "prev_value": 6737773.0
     },
     "rrp": {
-      "value": 0.376,
-      "date": "2026-12-11",
-      "change_pct": -85.78,
-      "prev_value": 2.645
+      "value": 0.329,
+      "date": "2026-12-14",
+      "change_pct": -12.5,
+      "prev_value": 0.376
     },
     "m2": {
       "value": 23532.8,
@@ -138,52 +138,52 @@
   },
   "sectors": {
     "tech": {
-      "close": 156.07,
-      "change_pct": 1.21,
-      "change_4w": -10.19,
-      "pct_52w": 38.6
+      "close": 154.26,
+      "change_pct": 0.7,
+      "change_4w": -6.37,
+      "pct_52w": 36.3
     },
     "financials": {
-      "close": 54.31,
-      "change_pct": -0.66,
-      "change_4w": -6.7,
-      "pct_52w": 54.9
+      "close": 53.08,
+      "change_pct": -1.08,
+      "change_4w": -8.77,
+      "pct_52w": 45.2
     },
     "energy": {
-      "close": 58.82,
-      "change_pct": -4.81,
-      "change_4w": -8.57,
-      "pct_52w": 58.9
+      "close": 57.5,
+      "change_pct": -1.34,
+      "change_4w": -9.72,
+      "pct_52w": 54.2
     },
     "utilities": {
-      "close": 41.81,
-      "change_pct": -2.5,
-      "change_4w": -4.57,
-      "pct_52w": 34.6
+      "close": 42.17,
+      "change_pct": 0.05,
+      "change_4w": -4.42,
+      "pct_52w": 39.1
     },
     "healthcare": {
-      "close": 179.46,
-      "change_pct": -0.1,
-      "change_4w": -4.46,
-      "pct_52w": 75.0
+      "close": 176.82,
+      "change_pct": -0.89,
+      "change_4w": -5.89,
+      "pct_52w": 69.9
     },
     "consumer_disc": {
-      "close": 115.27,
-      "change_pct": 0.8,
-      "change_4w": -4.31,
-      "pct_52w": 54.0
+      "close": 115.15,
+      "change_pct": -0.24,
+      "change_4w": -2.54,
+      "pct_52w": 53.4
     },
     "industrials": {
-      "close": 163.53,
-      "change_pct": 0.66,
-      "change_4w": -3.49,
-      "pct_52w": 33.0
+      "close": 161.33,
+      "change_pct": -0.51,
+      "change_4w": -2.61,
+      "pct_52w": 26.9
     },
     "materials": {
-      "close": 49.86,
-      "change_pct": 0.22,
-      "change_4w": -4.74,
-      "pct_52w": 55.4
+      "close": 48.69,
+      "change_pct": -0.84,
+      "change_4w": -5.4,
+      "pct_52w": 44.5
     }
   },
   "macro": {
@@ -229,12 +229,12 @@
   },
   "sentiment": {
     "fear_greed": {
-      "score": 28,
-      "rating": "Fear"
+      "score": 24,
+      "rating": "Extreme Fear"
     },
     "skew": {
-      "close": 140.92,
-      "change_pct": 0.58,
+      "close": 143.61,
+      "change_pct": 0.0,
       "signal": "yellow",
       "combo_signal": "red",
       "combo_label": "총체적위기(VIX↑+Skew↑)"
@@ -262,60 +262,60 @@
   ],
   "news": [
     {
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "title": "Why Oracle’s earnings beat could bring good news for the AI trade",
+      "url": "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Fri, 11 Dec 2026 22:33:00 GMT",
-      "title_ko": "19 stocks that were up at least 5% as the S&P 500 sank this week"
+      "published": "Tue, 15 Dec 2026 15:23:00 GMT",
+      "title_ko": "Why Oracle’s earnings beat could bring good news for the AI trade"
     },
     {
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "title": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.",
+      "url": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Fri, 11 Dec 2026 22:08:00 GMT",
-      "title_ko": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began"
+      "published": "Tue, 15 Dec 2026 14:54:00 GMT",
+      "title_ko": "They landed jobs in one of the worst markets for new grads in years. Here’s how they did it."
     },
     {
-      "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "url": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
+      "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+      "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Fri, 11 Dec 2026 21:41:00 GMT",
-      "title_ko": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear"
+      "published": "Tue, 15 Dec 2026 14:48:00 GMT",
+      "title_ko": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows"
     },
     {
-      "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-      "url": "https://www.cnbc.com/2026/12/12/kalshi-block-trades-sports-contracts.html",
+      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
       "source": "CNBC",
-      "published": "Sat, 12 Dec 2026 11:05:01 GMT",
-      "title_ko": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen"
+      "published": "Tue, 15 Dec 2026 12:24:43 GMT",
+      "title_ko": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid"
     },
     {
-      "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+      "url": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
       "source": "CNBC",
-      "published": "Fri, 11 Dec 2026 15:29:07 GMT",
-      "title_ko": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates"
+      "published": "Tue, 15 Dec 2026 13:43:57 GMT",
+      "title_ko": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now"
     },
     {
-      "title": "Meta soars in a tough week for the market. What's going right there",
-      "url": "https://www.cnbc.com/investingclub/2026/12/11/meta-soars-in-a-tough-week-for-the-market-whats-going-right-there.html",
+      "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+      "url": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
       "source": "CNBC",
-      "published": "Fri, 11 Dec 2026 19:23:22 GMT",
-      "title_ko": "Meta soars in a tough week for the market. What's going right there"
+      "published": "Tue, 15 Dec 2026 12:45:08 GMT",
+      "title_ko": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs"
     },
     {
-      "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
+      "url": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
       "source": "CNBC",
-      "published": "Fri, 11 Dec 2026 20:23:20 GMT",
-      "title_ko": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue"
+      "published": "Tue, 15 Dec 2026 14:30:21 GMT",
+      "title_ko": "10-year Treasury yield ticks higher after November core producer prices were higher than expected"
     },
     {
-      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "title": "We're buying more of a newer position as the market enters oversold territory",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
       "source": "CNBC",
-      "published": "Fri, 11 Dec 2026 19:52:02 GMT",
-      "title_ko": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes"
+      "published": "Tue, 15 Dec 2026 14:27:57 GMT",
+      "title_ko": "We're buying more of a newer position as the market enters oversold territory"
     }
   ]
 }
