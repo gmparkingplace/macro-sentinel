@@ -1,74 +1,74 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "data": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "indices": {
       "sp500": {
-        "close": 7196.6,
-        "prev_close": 6974.08,
-        "change_pct": 3.19,
-        "pct_52w": 57.6
+        "close": 7301.33,
+        "prev_close": 7196.6,
+        "change_pct": 1.46,
+        "pct_52w": 64.4
       },
       "nasdaq100": {
-        "close": 27406.29,
-        "prev_close": 26252.68,
-        "change_pct": 4.39,
-        "pct_52w": 53.6
+        "close": 27826.76,
+        "prev_close": 27406.29,
+        "change_pct": 1.53,
+        "pct_52w": 58.5
       },
       "russell": {
-        "close": 2667.86,
-        "prev_close": 2606.77,
-        "change_pct": 2.34,
-        "pct_52w": 39.5
+        "close": 2687.17,
+        "prev_close": 2667.86,
+        "change_pct": 0.72,
+        "pct_52w": 42.5
       },
       "vix": {
-        "close": 20.38,
-        "prev_close": 23.77,
-        "change_pct": -14.26,
-        "pct_52w": 26.3
+        "close": 17.39,
+        "prev_close": 20.38,
+        "change_pct": -14.67,
+        "pct_52w": 15.0
       }
     },
     "rates": {
       "us2y": {
-        "value": 4.71,
-        "date": "2026-12-16",
-        "change_pct": 0.86,
-        "prev_value": 4.67
+        "value": 4.81,
+        "date": "2026-12-17",
+        "change_pct": 2.12,
+        "prev_value": 4.71
       },
       "us10y": {
-        "value": 4.9,
-        "date": "2026-12-16",
-        "change_pct": 1.24,
-        "prev_value": 4.84
+        "value": 4.99,
+        "date": "2026-12-17",
+        "change_pct": 1.84,
+        "prev_value": 4.9
       },
       "tips10y": {
-        "value": 2.81,
-        "date": "2026-12-16",
-        "change_pct": 1.44,
-        "prev_value": 2.77
+        "value": 2.86,
+        "date": "2026-12-17",
+        "change_pct": 1.78,
+        "prev_value": 2.81
       }
     },
     "spreads": {
       "us2s10s": {
-        "value": 0.18,
-        "date": "2026-12-17",
-        "change_pct": -5.26,
-        "prev_value": 0.19
+        "value": 0.17,
+        "date": "2026-12-18",
+        "change_pct": -5.56,
+        "prev_value": 0.18
       },
       "us5s30s": {
         "value": null,
         "date": null
       },
       "hy_spread": {
-        "value": 3.89,
-        "date": "2026-12-16",
-        "change_pct": -0.51,
-        "prev_value": 3.91
+        "value": 3.71,
+        "date": "2026-12-17",
+        "change_pct": -4.63,
+        "prev_value": 3.89
       },
       "fra_ois": {
-        "value": 4.13,
-        "date": "2026-12-16",
-        "change_pct": 0.0,
+        "value": 4.14,
+        "date": "2026-12-17",
+        "change_pct": 0.24,
         "prev_value": 4.13
       }
     },
@@ -80,16 +80,16 @@
         "prev_value": 125.2032
       },
       "usdkrw": {
-        "close": 1339.68,
-        "prev_close": 1353.2,
-        "change_pct": -1.0,
-        "pct_52w": 11.1
+        "close": 1344.02,
+        "prev_close": 1338.8,
+        "change_pct": 0.39,
+        "pct_52w": 12.7
       },
       "usdjpy": {
-        "close": 161.26,
+        "close": 161.5,
         "prev_close": 162.14,
-        "change_pct": -0.54,
-        "pct_52w": 76.8
+        "change_pct": -0.39,
+        "pct_52w": 78.8
       },
       "eurusd": {
         "close": 1.07,
@@ -100,22 +100,22 @@
     },
     "commodities": {
       "wti": {
-        "close": 80.71,
-        "prev_close": 78.34,
-        "change_pct": 3.03,
+        "close": 81.05,
+        "prev_close": 81.51,
+        "change_pct": -0.56,
         "pct_52w": 39.7
       },
       "gold": {
-        "close": 3728.4,
-        "prev_close": 3638.8,
-        "change_pct": 2.46,
-        "pct_52w": 14.0
+        "close": 3675.1,
+        "prev_close": 3734.6,
+        "change_pct": -1.59,
+        "pct_52w": 11.6
       },
       "copper": {
-        "close": 5.5,
-        "prev_close": 5.22,
-        "change_pct": 5.36,
-        "pct_52w": 18.9
+        "close": 5.47,
+        "prev_close": 5.41,
+        "change_pct": 1.11,
+        "pct_52w": 17.0
       }
     },
     "liquidity": {
@@ -126,10 +126,10 @@
         "prev_value": 6743107.0
       },
       "rrp": {
-        "value": 19.502,
-        "date": "2026-12-17",
-        "change_pct": 97.57,
-        "prev_value": 9.871
+        "value": 0.468,
+        "date": "2026-12-18",
+        "change_pct": -97.6,
+        "prev_value": 19.502
       },
       "m2": {
         "value": 23532.8,
@@ -217,10 +217,10 @@
         "prev_value": 2.2
       },
       "ism_mfg": {
-        "value": 48.0,
-        "date": "2026-10-01",
-        "change_pct": -0.21,
-        "prev_value": 48.1
+        "value": 51.5,
+        "date": "2026-11-01",
+        "change_pct": 7.29,
+        "prev_value": 48.0
       },
       "ism_svc": {
         "value": 98.91297,
@@ -231,12 +231,12 @@
     },
     "sentiment": {
       "fear_greed": {
-        "score": 33,
+        "score": 40,
         "rating": "Fear"
       },
       "skew": {
-        "close": 141.01,
-        "change_pct": 1.07,
+        "close": 147.39,
+        "change_pct": 4.52,
         "signal": "yellow",
         "combo_signal": "orange",
         "combo_label": "숨겨진경고(VIX↓+Skew↑)"
@@ -252,46 +252,81 @@
     ],
     "news": [
       {
-        "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-        "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+        "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Thu, 17 Dec 2026 23:11:00 GMT",
-        "title_ko": "Chip stocks just entered a new bull market. Here’s what history says could happen next."
+        "published": "Fri, 18 Dec 2026 22:01:00 GMT",
+        "title_ko": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
       },
       {
-        "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-        "source": "CNBC",
-        "published": "Fri, 18 Dec 2026 00:00:10 GMT",
-        "title_ko": "Japan core inflation surges to highest in a year as markets brace for BOJ decision"
+        "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+        "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Fri, 18 Dec 2026 21:47:00 GMT",
+        "title_ko": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards"
       },
       {
-        "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
-        "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-        "source": "CNBC",
-        "published": "Thu, 17 Dec 2026 08:56:23 GMT",
-        "title_ko": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse"
+        "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+        "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Fri, 18 Dec 2026 21:37:00 GMT",
+        "title_ko": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed"
       },
       {
-        "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-        "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
         "source": "CNBC",
-        "published": "Thu, 17 Dec 2026 21:14:42 GMT",
-        "title_ko": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays"
+        "published": "Fri, 18 Dec 2026 22:13:40 GMT",
+        "title_ko": "Anthropic soars 12% to close above $2 trillion market cap for the first time"
       },
       {
-        "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-        "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+        "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
         "source": "CNBC",
-        "published": "Thu, 17 Dec 2026 22:15:31 GMT",
-        "title_ko": "Nike misses earnings and revenue estimates as sales drop in all key markets"
+        "published": "Fri, 18 Dec 2026 15:15:23 GMT",
+        "title_ko": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry"
       },
       {
-        "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-        "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+        "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+        "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
         "source": "CNBC",
-        "published": "Thu, 17 Dec 2026 23:15:50 GMT",
-        "title_ko": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared"
+        "published": "Fri, 18 Dec 2026 23:35:23 GMT",
+        "title_ko": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid"
+      },
+      {
+        "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+        "source": "CNBC",
+        "published": "Fri, 18 Dec 2026 22:43:03 GMT",
+        "title_ko": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing"
+      },
+      {
+        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+        "source": "CNBC",
+        "published": "Fri, 18 Dec 2026 17:11:02 GMT",
+        "title_ko": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?"
+      },
+      {
+        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+        "source": "CNBC",
+        "published": "Fri, 18 Dec 2026 19:58:58 GMT",
+        "title_ko": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning"
+      },
+      {
+        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+        "source": "CNBC",
+        "published": "Fri, 18 Dec 2026 19:54:20 GMT",
+        "title_ko": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates"
+      },
+      {
+        "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+        "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+        "source": "CNBC",
+        "published": "Fri, 18 Dec 2026 19:31:31 GMT",
+        "title_ko": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain"
       }
     ]
   },
@@ -303,13 +338,13 @@
     "tips": "red",
     "curve": "yellow",
     "sector": "red",
-    "sentiment": "red",
+    "sentiment": "yellow",
     "skew": "yellow",
     "combo": "yellow",
     "unemployment": "green",
     "oil": "yellow",
     "gdp": "green",
-    "gold_signal": "red",
+    "gold_signal": "yellow",
     "copper": "green",
     "ism_mfg": "red",
     "ism_svc": "yellow",
@@ -318,10 +353,9 @@
     "verdict": "WAIT",
     "stagflation_risk": false,
     "override_reason": [
-      "숨겨진경고: VIX 20.4(낮음)+Skew 141(높음)",
-      "Gold 극단 위험회피 $3728"
+      "숨겨진경고: VIX 17.4(낮음)+Skew 147(높음)"
     ],
-    "ratio": 0.4
+    "ratio": 0.425
   },
   "analysis": {
     "section0_summary": "분석 생성 실패",
