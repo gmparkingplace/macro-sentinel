@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "indices": {
     "sp500": {
-      "close": 7349.16,
-      "prev_close": 7301.33,
-      "change_pct": 0.66,
-      "pct_52w": 67.6
+      "close": 7318.07,
+      "prev_close": 7349.16,
+      "change_pct": -0.42,
+      "pct_52w": 65.5
     },
     "nasdaq100": {
-      "close": 27897.92,
-      "prev_close": 27826.76,
-      "change_pct": 0.26,
-      "pct_52w": 59.3
+      "close": 27528.26,
+      "prev_close": 27897.92,
+      "change_pct": -1.33,
+      "pct_52w": 55.0
     },
     "russell": {
-      "close": 2695.66,
-      "prev_close": 2687.17,
-      "change_pct": 0.32,
-      "pct_52w": 43.7
+      "close": 2676.87,
+      "prev_close": 2695.66,
+      "change_pct": -0.7,
+      "pct_52w": 40.9
     },
     "vix": {
-      "close": 17.0,
-      "prev_close": 17.39,
-      "change_pct": -2.24,
-      "pct_52w": 13.6
+      "close": 17.35,
+      "prev_close": 17.0,
+      "change_pct": 2.06,
+      "pct_52w": 14.9
     }
   },
   "rates": {
     "us2y": {
-      "value": 4.81,
-      "date": "2026-12-18",
-      "change_pct": 0.0,
+      "value": 4.86,
+      "date": "2026-12-21",
+      "change_pct": 1.04,
       "prev_value": 4.81
     },
     "us10y": {
-      "value": 4.98,
-      "date": "2026-12-18",
-      "change_pct": -0.2,
-      "prev_value": 4.99
+      "value": 5.02,
+      "date": "2026-12-21",
+      "change_pct": 0.8,
+      "prev_value": 4.98
     },
     "tips10y": {
-      "value": 2.84,
-      "date": "2026-12-18",
-      "change_pct": -0.7,
-      "prev_value": 2.86
+      "value": 2.87,
+      "date": "2026-12-21",
+      "change_pct": 1.06,
+      "prev_value": 2.84
     }
   },
   "spreads": {
     "us2s10s": {
-      "value": 0.16,
-      "date": "2026-12-21",
-      "change_pct": -5.88,
-      "prev_value": 0.17
+      "value": 0.17,
+      "date": "2026-12-22",
+      "change_pct": 6.25,
+      "prev_value": 0.16
     },
     "us5s30s": {
       "value": null,
       "date": null
     },
     "hy_spread": {
-      "value": 3.65,
-      "date": "2026-12-18",
-      "change_pct": -1.62,
-      "prev_value": 3.71
+      "value": 3.57,
+      "date": "2026-12-21",
+      "change_pct": -2.19,
+      "prev_value": 3.65
     },
     "fra_ois": {
       "value": 4.13,
-      "date": "2026-12-18",
-      "change_pct": -0.24,
-      "prev_value": 4.14
+      "date": "2026-12-21",
+      "change_pct": 0.0,
+      "prev_value": 4.13
     }
   },
   "fx": {
@@ -78,16 +78,16 @@
       "prev_value": 125.7824
     },
     "usdkrw": {
-      "close": 1338.81,
-      "prev_close": 1342.4,
-      "change_pct": -0.27,
-      "pct_52w": 10.8
+      "close": 1337.65,
+      "prev_close": 1331.51,
+      "change_pct": 0.46,
+      "pct_52w": 10.4
     },
     "usdjpy": {
-      "close": 161.73,
+      "close": 161.64,
       "prev_close": 161.69,
-      "change_pct": 0.02,
-      "pct_52w": 80.8
+      "change_pct": -0.03,
+      "pct_52w": 80.0
     },
     "eurusd": {
       "close": 1.07,
@@ -98,22 +98,22 @@
   },
   "commodities": {
     "wti": {
-      "close": 81.43,
-      "prev_close": 81.43,
-      "change_pct": 0.0,
-      "pct_52w": 40.3
+      "close": 84.1,
+      "prev_close": 81.94,
+      "change_pct": 2.64,
+      "pct_52w": 44.5
     },
     "gold": {
-      "close": 3641.1,
-      "prev_close": 3641.1,
-      "change_pct": 0.0,
-      "pct_52w": 10.0
+      "close": 3620.8,
+      "prev_close": 3635.9,
+      "change_pct": -0.42,
+      "pct_52w": 9.1
     },
     "copper": {
-      "close": 5.5,
-      "prev_close": 5.5,
-      "change_pct": 0.0,
-      "pct_52w": 18.9
+      "close": 5.46,
+      "prev_close": 5.42,
+      "change_pct": 0.74,
+      "pct_52w": 16.4
     }
   },
   "liquidity": {
@@ -124,66 +124,66 @@
       "prev_value": 6743107.0
     },
     "rrp": {
-      "value": 0.296,
-      "date": "2026-12-21",
-      "change_pct": -36.75,
-      "prev_value": 0.468
+      "value": 0.262,
+      "date": "2026-12-22",
+      "change_pct": -11.49,
+      "prev_value": 0.296
     },
     "m2": {
-      "value": 23532.8,
-      "date": "2026-10-01",
-      "change_pct": 0.51,
-      "prev_value": 23414.3
+      "value": 23623.4,
+      "date": "2026-11-01",
+      "change_pct": 0.39,
+      "prev_value": 23532.1
     }
   },
   "sectors": {
     "tech": {
-      "close": 168.59,
-      "change_pct": 0.35,
-      "change_4w": 3.98,
-      "pct_52w": 55.2
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     },
     "financials": {
-      "close": 54.95,
-      "change_pct": 0.46,
-      "change_4w": -0.87,
-      "pct_52w": 61.6
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     },
     "energy": {
-      "close": 60.55,
-      "change_pct": 1.51,
-      "change_4w": 1.82,
-      "pct_52w": 66.0
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     },
     "utilities": {
-      "close": 42.84,
-      "change_pct": 0.52,
-      "change_4w": -0.3,
-      "pct_52w": 51.8
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     },
     "healthcare": {
-      "close": 178.06,
-      "change_pct": 0.41,
-      "change_4w": -0.36,
-      "pct_52w": 73.7
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     },
     "consumer_disc": {
-      "close": 117.54,
-      "change_pct": 0.12,
-      "change_4w": 0.75,
-      "pct_52w": 67.0
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     },
     "industrials": {
-      "close": 166.75,
-      "change_pct": 0.8,
-      "change_4w": 2.97,
-      "pct_52w": 39.9
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     },
     "materials": {
-      "close": 48.85,
-      "change_pct": 0.6,
-      "change_4w": -1.29,
-      "pct_52w": 45.9
+      "close": NaN,
+      "change_pct": NaN,
+      "change_4w": NaN,
+      "pct_52w": NaN
     }
   },
   "macro": {
@@ -233,8 +233,8 @@
       "rating": "Fear"
     },
     "skew": {
-      "close": 150.7,
-      "change_pct": 2.25,
+      "close": 152.34,
+      "change_pct": 1.09,
       "signal": "red",
       "combo_signal": "orange",
       "combo_label": "숨겨진경고(VIX↓+Skew↑)"
@@ -250,18 +250,39 @@
   ],
   "news": [
     {
-      "title": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "url": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Mon, 21 Dec 2026 22:07:00 GMT",
-      "title_ko": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce."
+      "published": "Tue, 22 Dec 2026 22:45:00 GMT",
+      "title_ko": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question."
     },
     {
-      "title": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-      "url": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "Mon, 21 Dec 2026 21:47:00 GMT",
-      "title_ko": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone"
+      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+      "source": "CNBC",
+      "published": "Tue, 22 Dec 2026 13:12:44 GMT",
+      "title_ko": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves"
+    },
+    {
+      "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "source": "CNBC",
+      "published": "Tue, 22 Dec 2026 23:56:51 GMT",
+      "title_ko": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids"
+    },
+    {
+      "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "source": "CNBC",
+      "published": "Tue, 22 Dec 2026 18:18:48 GMT",
+      "title_ko": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected"
+    },
+    {
+      "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "source": "CNBC",
+      "published": "Tue, 22 Dec 2026 20:17:23 GMT",
+      "title_ko": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here"
     },
     {
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
@@ -271,39 +292,18 @@
       "title_ko": "China's record-low bond yields are stoking worries of a Japan-style stagnation"
     },
     {
-      "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-      "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
       "source": "CNBC",
-      "published": "Tue, 22 Dec 2026 02:53:49 GMT",
-      "title_ko": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations"
+      "published": "Tue, 22 Dec 2026 23:12:44 GMT",
+      "title_ko": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid"
     },
     {
-      "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-      "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+      "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
       "source": "CNBC",
-      "published": "Mon, 21 Dec 2026 21:07:17 GMT",
-      "title_ko": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays"
-    },
-    {
-      "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-      "source": "CNBC",
-      "published": "Mon, 21 Dec 2026 15:09:00 GMT",
-      "title_ko": "Trader who made $300 million timing March low makes new bullish S&P 500 bet"
-    },
-    {
-      "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
-      "url": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
-      "source": "CNBC",
-      "published": "Mon, 21 Dec 2026 20:03:45 GMT",
-      "title_ko": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in"
-    },
-    {
-      "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-      "url": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
-      "source": "CNBC",
-      "published": "Mon, 21 Dec 2026 19:52:12 GMT",
-      "title_ko": "Shares of this medical device maker are cheap while earnings are improving. How to trade it"
+      "published": "Tue, 22 Dec 2026 19:55:42 GMT",
+      "title_ko": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages"
     }
   ]
 }
