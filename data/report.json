@@ -1,74 +1,74 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "data": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "indices": {
       "sp500": {
-        "close": 7318.07,
-        "prev_close": 7349.16,
-        "change_pct": -0.42,
-        "pct_52w": 65.5
+        "close": 7378.44,
+        "prev_close": 7318.07,
+        "change_pct": 0.82,
+        "pct_52w": 69.5
       },
       "nasdaq100": {
-        "close": 27528.26,
-        "prev_close": 27897.92,
-        "change_pct": -1.33,
-        "pct_52w": 55.0
+        "close": 27865.04,
+        "prev_close": 27528.26,
+        "change_pct": 1.22,
+        "pct_52w": 59.0
       },
       "russell": {
-        "close": 2676.87,
-        "prev_close": 2695.66,
-        "change_pct": -0.7,
-        "pct_52w": 40.9
+        "close": 2688.78,
+        "prev_close": 2676.87,
+        "change_pct": 0.44,
+        "pct_52w": 42.7
       },
       "vix": {
-        "close": 17.35,
-        "prev_close": 17.0,
-        "change_pct": 2.06,
-        "pct_52w": 14.9
+        "close": 15.68,
+        "prev_close": 17.35,
+        "change_pct": -9.63,
+        "pct_52w": 8.6
       }
     },
     "rates": {
       "us2y": {
-        "value": 4.86,
-        "date": "2026-12-21",
-        "change_pct": 1.04,
-        "prev_value": 4.81
+        "value": 4.85,
+        "date": "2026-12-22",
+        "change_pct": -0.21,
+        "prev_value": 4.86
       },
       "us10y": {
         "value": 5.02,
-        "date": "2026-12-21",
-        "change_pct": 0.8,
-        "prev_value": 4.98
+        "date": "2026-12-22",
+        "change_pct": 0.0,
+        "prev_value": 5.02
       },
       "tips10y": {
-        "value": 2.87,
-        "date": "2026-12-21",
-        "change_pct": 1.06,
-        "prev_value": 2.84
+        "value": 2.86,
+        "date": "2026-12-22",
+        "change_pct": -0.35,
+        "prev_value": 2.87
       }
     },
     "spreads": {
       "us2s10s": {
         "value": 0.17,
-        "date": "2026-12-22",
-        "change_pct": 6.25,
-        "prev_value": 0.16
+        "date": "2026-12-23",
+        "change_pct": 0.0,
+        "prev_value": 0.17
       },
       "us5s30s": {
         "value": null,
         "date": null
       },
       "hy_spread": {
-        "value": 3.57,
-        "date": "2026-12-21",
-        "change_pct": -2.19,
-        "prev_value": 3.65
+        "value": 3.58,
+        "date": "2026-12-22",
+        "change_pct": 0.28,
+        "prev_value": 3.57
       },
       "fra_ois": {
-        "value": 4.13,
-        "date": "2026-12-21",
-        "change_pct": 0.0,
+        "value": 4.14,
+        "date": "2026-12-22",
+        "change_pct": 0.24,
         "prev_value": 4.13
       }
     },
@@ -80,42 +80,42 @@
         "prev_value": 125.7824
       },
       "usdkrw": {
-        "close": 1337.65,
-        "prev_close": 1331.51,
-        "change_pct": 0.46,
-        "pct_52w": 10.4
+        "close": 1334.46,
+        "prev_close": 1336.33,
+        "change_pct": -0.14,
+        "pct_52w": 9.3
       },
       "usdjpy": {
-        "close": 161.64,
-        "prev_close": 161.69,
-        "change_pct": -0.03,
-        "pct_52w": 80.0
+        "close": 161.76,
+        "prev_close": 161.61,
+        "change_pct": 0.09,
+        "pct_52w": 81.0
       },
       "eurusd": {
         "close": 1.07,
         "prev_close": 1.07,
         "change_pct": 0.0,
-        "pct_52w": 2.4
+        "pct_52w": 2.6
       }
     },
     "commodities": {
       "wti": {
-        "close": 84.1,
-        "prev_close": 81.94,
-        "change_pct": 2.64,
-        "pct_52w": 44.5
+        "close": 81.11,
+        "prev_close": 84.34,
+        "change_pct": -3.83,
+        "pct_52w": 39.8
       },
       "gold": {
-        "close": 3620.8,
-        "prev_close": 3635.9,
-        "change_pct": -0.42,
-        "pct_52w": 9.1
+        "close": 3649.4,
+        "prev_close": 3607.3,
+        "change_pct": 1.17,
+        "pct_52w": 10.4
       },
       "copper": {
-        "close": 5.46,
-        "prev_close": 5.42,
-        "change_pct": 0.74,
-        "pct_52w": 16.4
+        "close": 5.52,
+        "prev_close": 5.39,
+        "change_pct": 2.41,
+        "pct_52w": 20.1
       }
     },
     "liquidity": {
@@ -126,10 +126,10 @@
         "prev_value": 6743107.0
       },
       "rrp": {
-        "value": 0.262,
-        "date": "2026-12-22",
-        "change_pct": -11.49,
-        "prev_value": 0.296
+        "value": 1.415,
+        "date": "2026-12-23",
+        "change_pct": 440.08,
+        "prev_value": 0.262
       },
       "m2": {
         "value": 23623.4,
@@ -140,52 +140,52 @@
     },
     "sectors": {
       "tech": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 166.81,
+        "change_pct": 1.26,
+        "change_4w": 6.35,
+        "pct_52w": 52.9
       },
       "financials": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 55.52,
+        "change_pct": 0.49,
+        "change_4w": -0.66,
+        "pct_52w": 66.1
       },
       "energy": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 61.54,
+        "change_pct": 0.15,
+        "change_4w": 2.48,
+        "pct_52w": 69.6
       },
       "utilities": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 43.35,
+        "change_pct": 0.6,
+        "change_4w": 0.7,
+        "pct_52w": 58.2
       },
       "healthcare": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 179.76,
+        "change_pct": 0.68,
+        "change_4w": -2.29,
+        "pct_52w": 77.0
       },
       "consumer_disc": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 118.39,
+        "change_pct": 0.26,
+        "change_4w": 0.8,
+        "pct_52w": 71.4
       },
       "industrials": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 168.57,
+        "change_pct": 1.28,
+        "change_4w": 4.65,
+        "pct_52w": 45.3
       },
       "materials": {
-        "close": NaN,
-        "change_pct": NaN,
-        "change_4w": NaN,
-        "pct_52w": NaN
+        "close": 49.31,
+        "change_pct": 0.86,
+        "change_4w": -0.9,
+        "pct_52w": 50.5
       }
     },
     "macro": {
@@ -206,8 +206,8 @@
         "prev_value": 4.1
       },
       "pce": {
-        "value": 3.84,
-        "date": "2026-10-01",
+        "value": 3.75,
+        "date": "2026-11-01",
         "change_pct": null
       },
       "gdp_growth": {
@@ -231,39 +231,74 @@
     },
     "sentiment": {
       "fear_greed": {
-        "score": 41,
+        "score": 44,
         "rating": "Fear"
       },
       "skew": {
-        "close": 152.34,
-        "change_pct": 1.09,
+        "close": 154.8,
+        "change_pct": 1.61,
         "signal": "red",
         "combo_signal": "orange",
         "combo_label": "숨겨진경고(VIX↓+Skew↑)"
       }
     },
-    "calendar": [
-      {
-        "date": "2026-12-23",
-        "event": "PCE 발표 (11월)",
-        "category": "pce",
-        "impact": "high"
-      }
-    ],
+    "calendar": [],
     "news": [
       {
-        "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+        "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+        "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Tue, 22 Dec 2026 22:45:00 GMT",
-        "title_ko": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question."
+        "published": "Thu, 24 Dec 2026 02:52:00 GMT",
+        "title_ko": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails"
       },
       {
-        "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-        "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+        "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+        "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Wed, 23 Dec 2026 22:13:00 GMT",
+        "title_ko": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks"
+      },
+      {
+        "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+        "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Wed, 23 Dec 2026 22:03:00 GMT",
+        "title_ko": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill"
+      },
+      {
+        "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+        "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "Wed, 23 Dec 2026 21:22:00 GMT",
+        "title_ko": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?"
+      },
+      {
+        "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+        "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
         "source": "CNBC",
-        "published": "Tue, 22 Dec 2026 13:12:44 GMT",
-        "title_ko": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves"
+        "published": "Wed, 23 Dec 2026 21:37:12 GMT",
+        "title_ko": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
+      },
+      {
+        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+        "source": "CNBC",
+        "published": "Wed, 23 Dec 2026 22:12:49 GMT",
+        "title_ko": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+      },
+      {
+        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+        "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+        "source": "CNBC",
+        "published": "Wed, 23 Dec 2026 23:58:09 GMT",
+        "title_ko": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children"
+      },
+      {
+        "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+        "source": "CNBC",
+        "published": "Wed, 23 Dec 2026 21:02:02 GMT",
+        "title_ko": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
       },
       {
         "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
@@ -273,50 +308,22 @@
         "title_ko": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids"
       },
       {
-        "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-        "url": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+        "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+        "url": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
         "source": "CNBC",
-        "published": "Tue, 22 Dec 2026 18:18:48 GMT",
-        "title_ko": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected"
-      },
-      {
-        "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-        "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-        "source": "CNBC",
-        "published": "Tue, 22 Dec 2026 20:17:23 GMT",
-        "title_ko": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here"
-      },
-      {
-        "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
-        "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-        "source": "CNBC",
-        "published": "Tue, 22 Dec 2026 02:48:32 GMT",
-        "title_ko": "China's record-low bond yields are stoking worries of a Japan-style stagnation"
-      },
-      {
-        "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-        "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
-        "source": "CNBC",
-        "published": "Tue, 22 Dec 2026 23:12:44 GMT",
-        "title_ko": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid"
-      },
-      {
-        "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-        "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-        "source": "CNBC",
-        "published": "Tue, 22 Dec 2026 19:55:42 GMT",
-        "title_ko": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages"
+        "published": "Wed, 23 Dec 2026 16:22:33 GMT",
+        "title_ko": "This consumer stock just went through a dramatic momentum shift. How to trade it from here"
       }
     ]
   },
   "scores": {
-    "vix": "yellow",
+    "vix": "green",
     "hy_spread": "yellow",
     "rates": "red",
     "dxy": "red",
     "tips": "red",
     "curve": "yellow",
-    "sector": "red",
+    "sector": "yellow",
     "sentiment": "yellow",
     "skew": "red",
     "combo": "yellow",
@@ -324,7 +331,7 @@
     "oil": "yellow",
     "gdp": "green",
     "gold_signal": "yellow",
-    "copper": "yellow",
+    "copper": "green",
     "ism_mfg": "red",
     "ism_svc": "yellow",
     "contrarian_signal": null,
@@ -332,9 +339,9 @@
     "verdict": "WAIT",
     "stagflation_risk": false,
     "override_reason": [
-      "숨겨진경고: VIX 17.4(낮음)+Skew 152(높음)"
+      "숨겨진경고: VIX 15.7(낮음)+Skew 155(높음)"
     ],
-    "ratio": 0.375
+    "ratio": 0.475
   },
   "analysis": {
     "section0_summary": "분석 생성 실패",
