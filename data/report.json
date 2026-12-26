@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "data": {
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "indices": {
       "sp500": {
         "close": 7430.93,
@@ -23,9 +23,9 @@
       },
       "vix": {
         "close": 14.82,
-        "prev_close": 15.68,
-        "change_pct": -5.48,
-        "pct_52w": 5.4
+        "prev_close": 14.82,
+        "change_pct": 0.0,
+        "pct_52w": 4.9
       }
     },
     "rates": {
@@ -80,16 +80,16 @@
         "prev_value": 125.7824
       },
       "usdkrw": {
-        "close": 1333.54,
+        "close": 1336.25,
         "prev_close": 1336.25,
-        "change_pct": -0.2,
-        "pct_52w": 8.9
+        "change_pct": 0.0,
+        "pct_52w": 9.9
       },
       "usdjpy": {
-        "close": 161.88,
+        "close": 161.81,
         "prev_close": 161.81,
-        "change_pct": 0.04,
-        "pct_52w": 82.1
+        "change_pct": 0.0,
+        "pct_52w": 81.5
       },
       "eurusd": {
         "close": 1.07,
@@ -112,10 +112,10 @@
         "pct_52w": 10.2
       },
       "copper": {
-        "close": 5.51,
+        "close": 5.45,
         "prev_close": 5.41,
-        "change_pct": 1.85,
-        "pct_52w": 19.5
+        "change_pct": 0.74,
+        "pct_52w": 15.8
       }
     },
     "liquidity": {
@@ -252,13 +252,6 @@
         "title_ko": "Is the stock market open on Christmas? Will the post office deliver mail?"
       },
       {
-        "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit",
-        "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "Thu, 24 Dec 2026 19:08:00 GMT",
-        "title_ko": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit"
-      },
-      {
         "title": "Republicans are losing faith in the economy under Trump, surveys show",
         "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
         "source": "CNBC",
@@ -292,20 +285,6 @@
         "source": "CNBC",
         "published": "Wed, 23 Dec 2026 21:37:12 GMT",
         "title_ko": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
-      },
-      {
-        "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-        "source": "CNBC",
-        "published": "Wed, 23 Dec 2026 21:02:02 GMT",
-        "title_ko": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand"
-      },
-      {
-        "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-        "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-        "source": "CNBC",
-        "published": "Wed, 23 Dec 2026 15:16:06 GMT",
-        "title_ko": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows"
       }
     ]
   },
@@ -324,7 +303,7 @@
     "oil": "yellow",
     "gdp": "green",
     "gold_signal": "yellow",
-    "copper": "green",
+    "copper": "yellow",
     "ism_mfg": "red",
     "ism_svc": "yellow",
     "contrarian_signal": null,
@@ -334,7 +313,7 @@
     "override_reason": [
       "숨겨진경고: VIX 14.8(낮음)+Skew 152(높음)"
     ],
-    "ratio": 0.5
+    "ratio": 0.475
   },
   "analysis": {
     "section0_summary": "분석 생성 실패",
