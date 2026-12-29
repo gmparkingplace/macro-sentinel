@@ -1,93 +1,93 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-29",
   "indices": {
     "sp500": {
-      "close": 7430.93,
-      "prev_close": 7378.44,
-      "change_pct": 0.71,
-      "pct_52w": 72.9
+      "close": 7418.97,
+      "prev_close": 7430.93,
+      "change_pct": -0.16,
+      "pct_52w": 72.1
     },
     "nasdaq100": {
-      "close": 28003.51,
-      "prev_close": 27865.04,
-      "change_pct": 0.5,
-      "pct_52w": 60.6
+      "close": 27924.63,
+      "prev_close": 28003.51,
+      "change_pct": -0.28,
+      "pct_52w": 59.7
     },
     "russell": {
-      "close": 2701.4,
-      "prev_close": 2688.78,
-      "change_pct": 0.47,
-      "pct_52w": 44.6
+      "close": 2692.19,
+      "prev_close": 2701.4,
+      "change_pct": -0.34,
+      "pct_52w": 43.2
     },
     "vix": {
-      "close": 14.82,
-      "prev_close": 14.82,
+      "close": 15.43,
+      "prev_close": 15.43,
       "change_pct": 0.0,
-      "pct_52w": 4.9
+      "pct_52w": 6.2
     }
   },
   "rates": {
     "us2y": {
       "value": 4.85,
-      "date": "2026-12-22",
+      "date": "2026-12-24",
       "change_pct": -0.21,
       "prev_value": 4.86
     },
     "us10y": {
-      "value": 5.02,
-      "date": "2026-12-22",
-      "change_pct": 0.0,
-      "prev_value": 5.02
+      "value": 5.04,
+      "date": "2026-12-24",
+      "change_pct": 0.2,
+      "prev_value": 5.03
     },
     "tips10y": {
-      "value": 2.86,
-      "date": "2026-12-22",
-      "change_pct": -0.35,
-      "prev_value": 2.87
+      "value": 2.87,
+      "date": "2026-12-24",
+      "change_pct": 0.35,
+      "prev_value": 2.86
     }
   },
   "spreads": {
     "us2s10s": {
       "value": 0.19,
-      "date": "2026-12-24",
-      "change_pct": 11.76,
-      "prev_value": 0.17
+      "date": "2026-12-28",
+      "change_pct": 0.0,
+      "prev_value": 0.19
     },
     "us5s30s": {
       "value": null,
       "date": null
     },
     "hy_spread": {
-      "value": 3.55,
-      "date": "2026-12-23",
-      "change_pct": -0.84,
-      "prev_value": 3.58
+      "value": 3.53,
+      "date": "2026-12-24",
+      "change_pct": -0.56,
+      "prev_value": 3.55
     },
     "fra_ois": {
-      "value": 4.13,
-      "date": "2026-12-23",
-      "change_pct": -0.24,
-      "prev_value": 4.14
+      "value": 4.14,
+      "date": "2026-12-24",
+      "change_pct": 0.24,
+      "prev_value": 4.13
     }
   },
   "fx": {
     "dxy": {
-      "value": 125.8799,
-      "date": "2026-12-18",
-      "change_pct": 0.08,
-      "prev_value": 125.7824
+      "value": 125.3748,
+      "date": "2026-12-24",
+      "change_pct": -0.27,
+      "prev_value": 125.7082
     },
     "usdkrw": {
-      "close": 1336.25,
-      "prev_close": 1336.25,
-      "change_pct": 0.0,
-      "pct_52w": 9.9
+      "close": 1332.33,
+      "prev_close": 1333.25,
+      "change_pct": -0.07,
+      "pct_52w": 8.5
     },
     "usdjpy": {
-      "close": 161.81,
-      "prev_close": 161.81,
-      "change_pct": 0.0,
-      "pct_52w": 81.5
+      "close": 162.65,
+      "prev_close": 161.91,
+      "change_pct": 0.46,
+      "pct_52w": 88.6
     },
     "eurusd": {
       "close": 1.07,
@@ -98,36 +98,36 @@
   },
   "commodities": {
     "wti": {
-      "close": 80.93,
-      "prev_close": 81.29,
-      "change_pct": -0.44,
+      "close": 80.95,
+      "prev_close": 80.95,
+      "change_pct": 0.0,
       "pct_52w": 39.5
     },
     "gold": {
-      "close": 3646.7,
-      "prev_close": 3618.6,
-      "change_pct": 0.78,
-      "pct_52w": 10.2
+      "close": 3624.0,
+      "prev_close": 3624.0,
+      "change_pct": 0.0,
+      "pct_52w": 9.2
     },
     "copper": {
-      "close": 5.45,
-      "prev_close": 5.41,
-      "change_pct": 0.74,
-      "pct_52w": 15.8
+      "close": 5.49,
+      "prev_close": 5.49,
+      "change_pct": 0.0,
+      "pct_52w": 18.2
     }
   },
   "liquidity": {
     "fed_bs": {
-      "value": 6749679.0,
-      "date": "2026-12-16",
-      "change_pct": 0.1,
-      "prev_value": 6743107.0
+      "value": 6758063.0,
+      "date": "2026-12-23",
+      "change_pct": 0.12,
+      "prev_value": 6749679.0
     },
     "rrp": {
       "value": 0.85,
-      "date": "2026-12-24",
-      "change_pct": -39.93,
-      "prev_value": 1.415
+      "date": "2026-12-28",
+      "change_pct": 0.0,
+      "prev_value": 0.85
     },
     "m2": {
       "value": 23623.4,
@@ -138,52 +138,52 @@
   },
   "sectors": {
     "tech": {
-      "close": 167.56,
-      "change_pct": 0.45,
-      "change_4w": 7.72,
-      "pct_52w": 53.9
+      "close": 167.34,
+      "change_pct": -0.13,
+      "change_4w": 3.55,
+      "pct_52w": 53.6
     },
     "financials": {
-      "close": 56.1,
-      "change_pct": 1.04,
-      "change_4w": -0.34,
-      "pct_52w": 70.7
+      "close": 55.98,
+      "change_pct": -0.21,
+      "change_4w": -1.18,
+      "pct_52w": 69.8
     },
     "energy": {
-      "close": 62.08,
-      "change_pct": 0.88,
-      "change_4w": 2.61,
-      "pct_52w": 71.7
+      "close": 62.3,
+      "change_pct": 0.35,
+      "change_4w": 0.79,
+      "pct_52w": 72.2
     },
     "utilities": {
-      "close": 43.69,
-      "change_pct": 0.78,
-      "change_4w": 1.02,
-      "pct_52w": 62.5
+      "close": 43.63,
+      "change_pct": -0.14,
+      "change_4w": 0.97,
+      "pct_52w": 61.7
     },
     "healthcare": {
-      "close": 181.48,
-      "change_pct": 0.96,
-      "change_4w": -0.8,
-      "pct_52w": 80.4
+      "close": 181.35,
+      "change_pct": -0.07,
+      "change_4w": -0.66,
+      "pct_52w": 80.1
     },
     "consumer_disc": {
-      "close": 119.01,
-      "change_pct": 0.52,
-      "change_4w": 1.53,
-      "pct_52w": 74.6
+      "close": 118.51,
+      "change_pct": -0.42,
+      "change_4w": -1.25,
+      "pct_52w": 72.0
     },
     "industrials": {
       "close": 169.66,
-      "change_pct": 0.65,
-      "change_4w": 4.46,
+      "change_pct": 0.0,
+      "change_4w": 1.96,
       "pct_52w": 48.5
     },
     "materials": {
-      "close": 49.73,
-      "change_pct": 0.85,
-      "change_4w": -2.09,
-      "pct_52w": 54.8
+      "close": 49.87,
+      "change_pct": 0.28,
+      "change_4w": -3.01,
+      "pct_52w": 56.2
     }
   },
   "macro": {
@@ -229,12 +229,12 @@
   },
   "sentiment": {
     "fear_greed": {
-      "score": 46,
+      "score": 45,
       "rating": "Neutral"
     },
     "skew": {
-      "close": 152.37,
-      "change_pct": -1.57,
+      "close": 153.73,
+      "change_pct": 0.89,
       "signal": "red",
       "combo_signal": "orange",
       "combo_label": "숨겨진경고(VIX↓+Skew↑)"
@@ -243,46 +243,88 @@
   "calendar": [],
   "news": [
     {
-      "title": "Is the stock market open on Christmas? Will the post office deliver mail?",
-      "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+      "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Thu, 24 Dec 2026 21:00:00 GMT",
-      "title_ko": "Is the stock market open on Christmas? Will the post office deliver mail?"
+      "published": "Mon, 28 Dec 2026 20:59:00 GMT",
+      "title_ko": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
     },
     {
-      "title": "Republicans are losing faith in the economy under Trump, surveys show",
-      "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-      "source": "CNBC",
-      "published": "Wed, 23 Dec 2026 15:03:18 GMT",
-      "title_ko": "Republicans are losing faith in the economy under Trump, surveys show"
+      "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+      "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "Mon, 28 Dec 2026 19:31:00 GMT",
+      "title_ko": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better."
     },
     {
-      "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-      "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-      "source": "CNBC",
-      "published": "Thu, 24 Dec 2026 06:07:43 GMT",
-      "title_ko": "The controversial Rosebank oil field in Britain highlights a global energy tension"
+      "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+      "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "published": "Mon, 28 Dec 2026 18:13:00 GMT",
+      "title_ko": "It’s not just chips — how new controls on exports to China could hit the broader AI trade"
     },
     {
-      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
+      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
       "source": "CNBC",
-      "published": "Wed, 23 Dec 2026 22:12:49 GMT",
-      "title_ko": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill"
+      "published": "Tue, 29 Dec 2026 03:55:19 GMT",
+      "title_ko": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test"
     },
     {
-      "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-      "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
+      "title": "The housing market is still struggling, but prices keep rising. Here's why",
+      "url": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
       "source": "CNBC",
-      "published": "Thu, 24 Dec 2026 16:44:04 GMT",
-      "title_ko": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback"
+      "published": "Mon, 28 Dec 2026 19:56:55 GMT",
+      "title_ko": "The housing market is still struggling, but prices keep rising. Here's why"
     },
     {
-      "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "source": "CNBC",
-      "published": "Wed, 23 Dec 2026 21:37:12 GMT",
-      "title_ko": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’"
+      "published": "Mon, 28 Dec 2026 14:33:25 GMT",
+      "title_ko": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
+    },
+    {
+      "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+      "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+      "source": "CNBC",
+      "published": "Mon, 28 Dec 2026 22:02:35 GMT",
+      "title_ko": "U.S. investors double down on domestic prediction markets after regulatory losses in India"
+    },
+    {
+      "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+      "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+      "source": "CNBC",
+      "published": "Sun, 27 Dec 2026 06:00:01 GMT",
+      "title_ko": "China's lookalike cars are forcing Western automakers into a fight on two fronts"
+    },
+    {
+      "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+      "source": "CNBC",
+      "published": "Mon, 28 Dec 2026 13:00:41 GMT",
+      "title_ko": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1"
+    },
+    {
+      "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "url": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "source": "CNBC",
+      "published": "Mon, 28 Dec 2026 16:59:21 GMT",
+      "title_ko": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it"
+    },
+    {
+      "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "source": "CNBC",
+      "published": "Mon, 28 Dec 2026 17:31:11 GMT",
+      "title_ko": "From AI bets to oil shocks: Turbulent 2026 in six charts"
+    },
+    {
+      "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+      "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "source": "CNBC",
+      "published": "Mon, 28 Dec 2026 20:02:19 GMT",
+      "title_ko": "Stocks are hit with a double-whammy — plus, our Anthropic investment case"
     }
   ]
 }
