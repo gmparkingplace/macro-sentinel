@@ -1,73 +1,73 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "data": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "indices": {
       "sp500": {
-        "close": 7331.44,
-        "prev_close": 7393.4,
-        "change_pct": -0.84,
-        "pct_52w": 66.4
+        "close": 7265.61,
+        "prev_close": 7331.44,
+        "change_pct": -0.9,
+        "pct_52w": 62.1
       },
       "nasdaq100": {
-        "close": 27555.18,
-        "prev_close": 27755.77,
-        "change_pct": -0.72,
-        "pct_52w": 55.3
+        "close": 27264.36,
+        "prev_close": 27555.18,
+        "change_pct": -1.06,
+        "pct_52w": 51.9
       },
       "russell": {
-        "close": 2645.17,
-        "prev_close": 2686.33,
-        "change_pct": -1.53,
-        "pct_52w": 36.1
+        "close": 2621.44,
+        "prev_close": 2645.18,
+        "change_pct": -0.9,
+        "pct_52w": 32.6
       },
       "vix": {
-        "close": 16.82,
-        "prev_close": 15.55,
-        "change_pct": 8.17,
-        "pct_52w": 11.5
+        "close": 17.69,
+        "prev_close": 16.82,
+        "change_pct": 5.17,
+        "pct_52w": 14.8
       }
     },
     "rates": {
       "us2y": {
-        "value": 4.85,
-        "date": "2026-12-29",
-        "change_pct": 0.0,
+        "value": 4.83,
+        "date": "2026-12-30",
+        "change_pct": -0.41,
         "prev_value": 4.85
       },
       "us10y": {
-        "value": 5.07,
-        "date": "2026-12-29",
-        "change_pct": 0.6,
-        "prev_value": 5.04
+        "value": 5.06,
+        "date": "2026-12-30",
+        "change_pct": -0.2,
+        "prev_value": 5.07
       },
       "tips10y": {
-        "value": 2.89,
-        "date": "2026-12-29",
-        "change_pct": 0.7,
-        "prev_value": 2.87
+        "value": 2.9,
+        "date": "2026-12-30",
+        "change_pct": 0.35,
+        "prev_value": 2.89
       }
     },
     "spreads": {
       "us2s10s": {
         "value": 0.23,
-        "date": "2026-12-30",
-        "change_pct": 4.55,
-        "prev_value": 0.22
+        "date": "2026-12-31",
+        "change_pct": 0.0,
+        "prev_value": 0.23
       },
       "us5s30s": {
         "value": null,
         "date": null
       },
       "hy_spread": {
-        "value": 3.51,
-        "date": "2026-12-29",
-        "change_pct": -0.28,
-        "prev_value": 3.52
+        "value": 3.56,
+        "date": "2026-12-30",
+        "change_pct": 1.42,
+        "prev_value": 3.51
       },
       "fra_ois": {
         "value": 4.14,
-        "date": "2026-12-29",
+        "date": "2026-12-30",
         "change_pct": 0.0,
         "prev_value": 4.14
       }
@@ -80,22 +80,22 @@
         "prev_value": 125.7082
       },
       "usdkrw": {
-        "close": 1329.05,
-        "prev_close": 1330.55,
-        "change_pct": -0.11,
-        "pct_52w": 7.3
+        "close": 1331.4,
+        "prev_close": 1333.61,
+        "change_pct": -0.17,
+        "pct_52w": 8.2
       },
       "usdjpy": {
-        "close": 162.38,
-        "prev_close": 162.74,
-        "change_pct": -0.22,
-        "pct_52w": 86.3
+        "close": 162.86,
+        "prev_close": 162.43,
+        "change_pct": 0.26,
+        "pct_52w": 90.4
       },
       "eurusd": {
         "close": 1.06,
         "prev_close": 1.06,
         "change_pct": 0.0,
-        "pct_52w": 0.8
+        "pct_52w": 3.3
       }
     },
     "commodities": {
@@ -120,16 +120,16 @@
     },
     "liquidity": {
       "fed_bs": {
-        "value": 6758063.0,
-        "date": "2026-12-23",
-        "change_pct": 0.12,
-        "prev_value": 6749679.0
+        "value": 6750637.0,
+        "date": "2026-12-30",
+        "change_pct": -0.11,
+        "prev_value": 6758063.0
       },
       "rrp": {
-        "value": 0.6,
-        "date": "2026-12-30",
-        "change_pct": -17.24,
-        "prev_value": 0.725
+        "value": 22.276,
+        "date": "2026-12-31",
+        "change_pct": 3612.67,
+        "prev_value": 0.6
       },
       "m2": {
         "value": 23623.4,
@@ -140,52 +140,52 @@
     },
     "sectors": {
       "tech": {
-        "close": 165.25,
-        "change_pct": -0.63,
-        "change_4w": 2.26,
-        "pct_52w": 50.9
+        "close": 162.99,
+        "change_pct": -1.37,
+        "change_4w": -1.39,
+        "pct_52w": 47.9
       },
       "financials": {
-        "close": 55.43,
+        "close": 54.9,
         "change_pct": -0.96,
-        "change_4w": -2.15,
-        "pct_52w": 65.4
+        "change_4w": -3.04,
+        "pct_52w": 61.2
       },
       "energy": {
-        "close": 62.67,
-        "change_pct": -0.7,
-        "change_4w": 1.39,
-        "pct_52w": 73.4
+        "close": 62.74,
+        "change_pct": 0.11,
+        "change_4w": 0.11,
+        "pct_52w": 73.6
       },
       "utilities": {
-        "close": 43.0,
-        "change_pct": -1.35,
-        "change_4w": -0.49,
-        "pct_52w": 53.8
+        "close": 42.62,
+        "change_pct": -0.88,
+        "change_4w": -2.09,
+        "pct_52w": 49.1
       },
       "healthcare": {
-        "close": 180.7,
-        "change_pct": -0.56,
-        "change_4w": -1.02,
-        "pct_52w": 78.9
+        "close": 179.66,
+        "change_pct": -0.58,
+        "change_4w": -0.22,
+        "pct_52w": 76.8
       },
       "consumer_disc": {
-        "close": 117.68,
-        "change_pct": -0.62,
-        "change_4w": -1.94,
-        "pct_52w": 67.7
+        "close": 116.83,
+        "change_pct": -0.72,
+        "change_4w": -3.55,
+        "pct_52w": 63.4
       },
       "industrials": {
-        "close": 167.89,
-        "change_pct": -0.73,
-        "change_4w": 0.9,
-        "pct_52w": 43.3
+        "close": 165.39,
+        "change_pct": -1.49,
+        "change_4w": -2.4,
+        "pct_52w": 35.9
       },
       "materials": {
-        "close": 49.13,
-        "change_pct": -1.7,
-        "change_4w": -4.45,
-        "pct_52w": 48.7
+        "close": 48.92,
+        "change_pct": -0.43,
+        "change_4w": -4.6,
+        "pct_52w": 46.6
       }
     },
     "macro": {
@@ -231,12 +231,12 @@
     },
     "sentiment": {
       "fear_greed": {
-        "score": 42,
+        "score": 40,
         "rating": "Fear"
       },
       "skew": {
-        "close": 149.14,
-        "change_pct": -0.54,
+        "close": 148.2,
+        "change_pct": -0.63,
         "signal": "yellow",
         "combo_signal": "orange",
         "combo_label": "숨겨진경고(VIX↓+Skew↑)"
@@ -245,67 +245,95 @@
     "calendar": [],
     "news": [
       {
-        "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-        "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+        "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+        "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Wed, 30 Dec 2026 22:42:00 GMT",
-        "title_ko": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’"
+        "published": "Thu, 31 Dec 2026 19:21:00 GMT",
+        "title_ko": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
       },
       {
-        "title": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet.",
-        "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+        "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+        "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Wed, 30 Dec 2026 20:21:00 GMT",
-        "title_ko": "Stocks got cheaper in 2026 without falling. But don’t get too excited yet."
+        "published": "Thu, 31 Dec 2026 18:43:00 GMT",
+        "title_ko": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
       },
       {
-        "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-        "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+        "title": "How the stock market has been transformed heading into 2027",
+        "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "Wed, 30 Dec 2026 19:42:00 GMT",
-        "title_ko": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’"
+        "published": "Thu, 31 Dec 2026 18:16:00 GMT",
+        "title_ko": "How the stock market has been transformed heading into 2027"
       },
       {
-        "title": "China's factory activity contracts for a third straight month",
-        "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+        "title": "Trump hikes Canada auto tariffs to 35%",
+        "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
         "source": "CNBC",
-        "published": "Thu, 31 Dec 2026 02:42:53 GMT",
-        "title_ko": "China's factory activity contracts for a third straight month"
+        "published": "Thu, 31 Dec 2026 23:22:08 GMT",
+        "title_ko": "Trump hikes Canada auto tariffs to 35%"
       },
       {
-        "title": "Prediction market traders are split on rate outlook for 2027",
-        "url": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+        "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+        "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
         "source": "CNBC",
-        "published": "Wed, 30 Dec 2026 19:47:49 GMT",
-        "title_ko": "Prediction market traders are split on rate outlook for 2027"
+        "published": "Thu, 31 Dec 2026 17:03:21 GMT",
+        "title_ko": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
       },
       {
-        "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-        "url": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+        "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+        "url": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
         "source": "CNBC",
-        "published": "Wed, 30 Dec 2026 16:35:48 GMT",
-        "title_ko": "How Trump is wielding Venezuela's oil to push for regime change in Cuba"
+        "published": "Thu, 31 Dec 2026 17:45:33 GMT",
+        "title_ko": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says"
+      },
+      {
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "source": "CNBC",
+        "published": "Thu, 31 Dec 2026 20:07:56 GMT",
+        "title_ko": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes"
+      },
+      {
+        "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+        "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "source": "CNBC",
+        "published": "Thu, 31 Dec 2026 19:21:31 GMT",
+        "title_ko": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
+      },
+      {
+        "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+        "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
+        "source": "CNBC",
+        "published": "Thu, 31 Dec 2026 18:06:35 GMT",
+        "title_ko": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
+      },
+      {
+        "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+        "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+        "source": "CNBC",
+        "published": "Thu, 31 Dec 2026 19:29:07 GMT",
+        "title_ko": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
+      },
+      {
+        "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+        "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+        "source": "CNBC",
+        "published": "Thu, 31 Dec 2026 06:00:01 GMT",
+        "title_ko": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
+      },
+      {
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+        "source": "CNBC",
+        "published": "Wed, 30 Dec 2026 19:43:41 GMT",
+        "title_ko": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
       },
       {
         "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
         "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
         "source": "CNBC",
-        "published": "Wed, 30 Dec 2026 13:25:09 GMT",
+        "published": "Thu, 31 Dec 2026 12:27:24 GMT",
         "title_ko": "Bombshell court ruling takes down one of crypto’s hottest trades"
-      },
-      {
-        "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-        "source": "CNBC",
-        "published": "Wed, 30 Dec 2026 04:51:27 GMT",
-        "title_ko": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
-      },
-      {
-        "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-        "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-        "source": "CNBC",
-        "published": "Wed, 30 Dec 2026 21:17:47 GMT",
-        "title_ko": "Short-term Treasury yields inch lower as investors assess Fed minutes"
       }
     ]
   },
@@ -316,7 +344,7 @@
     "dxy": "red",
     "tips": "red",
     "curve": "green",
-    "sector": "yellow",
+    "sector": "red",
     "sentiment": "yellow",
     "skew": "yellow",
     "combo": "yellow",
@@ -332,9 +360,9 @@
     "verdict": "WAIT",
     "stagflation_risk": false,
     "override_reason": [
-      "숨겨진경고: VIX 16.8(낮음)+Skew 149(높음)"
+      "숨겨진경고: VIX 17.7(낮음)+Skew 148(높음)"
     ],
-    "ratio": 0.475
+    "ratio": 0.45
   },
   "analysis": {
     "section0_summary": "분석 생성 실패",
