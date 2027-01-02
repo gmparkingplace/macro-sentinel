@@ -1,5 +1,5 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "indices": {
     "sp500": {
       "close": 7265.61,
@@ -21,8 +21,8 @@
     },
     "vix": {
       "close": 17.69,
-      "prev_close": 16.82,
-      "change_pct": 5.17,
+      "prev_close": 17.69,
+      "change_pct": 0.0,
       "pct_52w": 14.8
     }
   },
@@ -78,16 +78,16 @@
       "prev_value": 125.7082
     },
     "usdkrw": {
-      "close": 1331.4,
+      "close": 1333.61,
       "prev_close": 1333.61,
-      "change_pct": -0.17,
-      "pct_52w": 8.2
+      "change_pct": 0.0,
+      "pct_52w": 9.0
     },
     "usdjpy": {
-      "close": 162.86,
+      "close": 162.43,
       "prev_close": 162.43,
-      "change_pct": 0.26,
-      "pct_52w": 90.4
+      "change_pct": 0.0,
+      "pct_52w": 86.8
     },
     "eurusd": {
       "close": 1.06,
@@ -243,25 +243,18 @@
   "calendar": [],
   "news": [
     {
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Thu, 31 Dec 2026 19:21:00 GMT",
-      "title_ko": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better."
+      "published": "Sat, 02 Jan 2027 02:26:00 GMT",
+      "title_ko": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
     },
     {
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+      "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
       "source": "MarketWatch",
-      "published": "Thu, 31 Dec 2026 18:43:00 GMT",
-      "title_ko": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027"
-    },
-    {
-      "title": "How the stock market has been transformed heading into 2027",
-      "url": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "published": "Thu, 31 Dec 2026 18:16:00 GMT",
-      "title_ko": "How the stock market has been transformed heading into 2027"
+      "published": "Fri, 01 Jan 2027 18:04:00 GMT",
+      "title_ko": "6 stocks that look attractive because they are beaten down by tax-loss selling"
     },
     {
       "title": "Trump hikes Canada auto tariffs to 35%",
@@ -276,6 +269,20 @@
       "source": "CNBC",
       "published": "Thu, 31 Dec 2026 17:03:21 GMT",
       "title_ko": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says"
+    },
+    {
+      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "source": "CNBC",
+      "published": "Thu, 31 Dec 2026 06:00:01 GMT",
+      "title_ko": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
+    },
+    {
+      "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+      "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+      "source": "CNBC",
+      "published": "Wed, 30 Dec 2026 04:51:27 GMT",
+      "title_ko": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027"
     },
     {
       "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
@@ -299,13 +306,6 @@
       "title_ko": "Copper prices jump the most since July 2025 after Trump’s 15% tariff"
     },
     {
-      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-      "source": "CNBC",
-      "published": "Thu, 31 Dec 2026 18:06:35 GMT",
-      "title_ko": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
-    },
-    {
       "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
       "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
       "source": "CNBC",
@@ -313,11 +313,11 @@
       "title_ko": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track"
     },
     {
-      "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
       "source": "CNBC",
-      "published": "Thu, 31 Dec 2026 06:00:01 GMT",
-      "title_ko": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs"
+      "published": "Thu, 31 Dec 2026 18:06:35 GMT",
+      "title_ko": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card"
     },
     {
       "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
@@ -325,13 +325,6 @@
       "source": "CNBC",
       "published": "Wed, 30 Dec 2026 19:43:41 GMT",
       "title_ko": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show"
-    },
-    {
-      "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-      "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "source": "CNBC",
-      "published": "Thu, 31 Dec 2026 12:27:24 GMT",
-      "title_ko": "Bombshell court ruling takes down one of crypto’s hottest trades"
     }
   ]
 }
